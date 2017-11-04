@@ -1,4 +1,12 @@
-### OpenVPN设置
+### 虚拟机的网络设置
+
+![image](https://user-images.githubusercontent.com/4922024/32388637-8a650950-c085-11e7-895d-00a60cecff77.png)
+
+![open2](https://user-images.githubusercontent.com/4922024/32388697-be7b337c-c085-11e7-810a-bd1cbcfee591.PNG)
+
+确保你的桥接设置跟我图里的一样。
+
+### 命令和配置文件
 
 client端(win10)：
 ```
@@ -105,10 +113,3 @@ iptables -t nat -A POSTROUTING -s 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
 
 唯一遇到的问题是，貌似win 10上的dns设置有点BUG，win 10总是用我无线网卡上的DNS查域名，获得到了被污染的地址，打不开google系的网站；我把无线网卡的DNS改成1.1.1.1(一个无效的值)，强制windows不用无线网卡查DNS，然后就完全正常了。
 
-### 检查虚拟机的网络设置
-
-![image](https://user-images.githubusercontent.com/4922024/32388637-8a650950-c085-11e7-895d-00a60cecff77.png)
-
-![open2](https://user-images.githubusercontent.com/4922024/32388697-be7b337c-c085-11e7-810a-bd1cbcfee591.PNG)
-
-确保你的桥接设置跟我图里的一样。
