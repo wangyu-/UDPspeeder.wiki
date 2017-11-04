@@ -8,7 +8,7 @@
 
 ### 命令和配置文件
 
-client端(win10)：
+OpenVPN client(win10)：
 ```
 client
 dev tun100       #也可只写dev tun       也可用tap
@@ -45,7 +45,7 @@ rcvbuf 4000000
 #txqueuelen 4000
 mute-replay-warnings
 ```
-server端(VPS)：
+OpenVPN server(VPS)：
 
 ```
 local 0.0.0.0
