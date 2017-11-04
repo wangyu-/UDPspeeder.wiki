@@ -8,6 +8,8 @@
 
 ### 命令和配置文件
 
+OpenVPN client运行在win10，UDPspeeder client运行在虚拟机；OpenVPN server和UDPspeeder server运行在Vultr日本的VPS，debian系统。
+
 OpenVPN client(win10)：
 ```
 client
@@ -108,8 +110,7 @@ iptables -t nat -A POSTROUTING -s 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
 
 以上贴出来的就是所有配置和命令了，再也没有其他的了。
 
-
-客户端运行在win10，udpspeeder client运行在虚拟机；server是Vultr日本的VPS，debian系统。不需要用ip route添加例外。直接就好使了，打开ip138显示的是VPS的IP。
+经过以上的设置，直接就好使了，打开ip138显示的是VPS的IP。
 
 唯一遇到的问题是，貌似win 10上的dns设置有点BUG，win 10总是用我无线网卡上的DNS查域名，获得到了被污染的地址，打不开google系的网站；我把无线网卡的DNS改成1.1.1.1(一个无效的值)，强制windows不用无线网卡查DNS，然后就完全正常了。
 
