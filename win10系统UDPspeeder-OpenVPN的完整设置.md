@@ -99,7 +99,7 @@ VPS里的UDPspeeder命令：
 ./speederv2_x86  -c -r45.76.100.53:8855 -l0.0.0.0:1234  --mode 0  --report 20
 ```
 
-server上全部的网络设置如下：
+VPS里全部的网络设置如下：
 ```
 echo 1 >/proc/sys/net/ipv4/ip_forward
 iptables -t nat -A POSTROUTING -s 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
