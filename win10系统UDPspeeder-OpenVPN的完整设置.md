@@ -82,11 +82,6 @@ rcvbuf 4000000
 txqueuelen 4000
 ```
 
-客户端运行在win10，udpspeeder client运行在虚拟机；server是Vultr日本的VPS，debian系统。不需要用ip route添加例外。直接就好使了，打开ip138显示的是VPS的IP。
-
-唯一遇到的问题是，貌似win 10上的dns设置有点BUG，win 10总是用我无线网卡上的DNS查域名，获得到了被污染的地址，打不开google系的网站；我把无线网卡的DNS改成1.1.1.1(一个无效的值)，强制windows不用无线网卡查DNS，然后就完全正常了。
-
-### 其他命令和设置
 VPS里的UDPspeeder命令：
 ```
 ./speederv2_amd64 -s -l0.0.0.0:8855 -r127.0.0.1:7777  --mode 0  --report 20
@@ -104,6 +99,11 @@ iptables -t nat -A POSTROUTING -s 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
 虚拟机上没有做过任何网络设置。windows上除了前面说到的dns设置，没有任何其他网络设置。
 
 以上贴出来的就是所有配置和命令了，再也没有其他的了。
+
+
+客户端运行在win10，udpspeeder client运行在虚拟机；server是Vultr日本的VPS，debian系统。不需要用ip route添加例外。直接就好使了，打开ip138显示的是VPS的IP。
+
+唯一遇到的问题是，貌似win 10上的dns设置有点BUG，win 10总是用我无线网卡上的DNS查域名，获得到了被污染的地址，打不开google系的网站；我把无线网卡的DNS改成1.1.1.1(一个无效的值)，强制windows不用无线网卡查DNS，然后就完全正常了。
 
 ### 检查虚拟机的网络设置
 
