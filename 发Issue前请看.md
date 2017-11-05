@@ -39,9 +39,15 @@
 因为不读readme.md产生低级错误。比如`为什么我配好了udp2raw而无法转发ssh`; udp2raw是udp tunnel，怎么能转发ssh。
 
 
+# 要求实现某个功能的Issue
 
+先用feature request标签搜索一下是否有人提过类似的需求，避免重复issue。
 
+# 其他ISSUE
 
+欢迎有一定技术基础和动手能力的人交流、讨论、提问；不欢迎小白和伸手党。
 
+小白：`我完全看不懂readme.md，请问这个到底应该怎么用` 
 
+伸手党：`readme.md太晦涩难懂，我要在xxx上运行，能不能发一下具体命令`
 
