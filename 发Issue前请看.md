@@ -26,7 +26,7 @@
 
 在软件两端加上--log-level 5和--log-position，贴出client和server端的完整命令和log；说明软件的版本。如果用了openvpn之类的需要配置文件的软件，贴出完整配置文件。
 
-贴出client和server端的`ip route` `ifconfig` `iptables-save` `netstat -nlp`的完整输出。
+贴出client和server端的`ip route` `ifconfig` `iptables-save` `netstat -nlp` `ip rule`的完整输出。
 
 ##### 补充说明
 
