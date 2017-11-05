@@ -38,6 +38,7 @@
 
 因为不读readme.md产生低级错误。比如`为什么我配好了udp2raw而无法转发ssh`; udp2raw是udp tunnel，怎么能转发ssh。
 
+在别人帮助解决了问题之后半路消失，不关issue也不提供任何反馈。
 
 # 要求实现某个功能的Issue
 
