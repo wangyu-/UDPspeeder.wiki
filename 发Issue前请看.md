@@ -26,7 +26,7 @@
 
 描述自己的client和server的网络情况,电信/网通/移动还是公司内网；如果是VPS的话，说明服务商和机房。
 
-在软件两端加上--log-level 5和--log-position，贴出client和server端的完整命令和log；如果用了openvpn之类的需要配置文件的软件，贴出完整配置文件。
+在软件两端加上--log-level 5和--log-position，贴出client和server端的完整命令和log；说明软件的版本。如果用了openvpn之类的需要配置文件的软件，贴出完整配置文件。
 
 贴出client和server端的`ip route` `ifconfig` `iptables-save` `netstat -nlp`的完整输出。
 
