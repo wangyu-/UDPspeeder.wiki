@@ -30,6 +30,8 @@
 
 贴出client和server端的`ip route` `ifconfig` `iptables-save` `netstat -nlp`的完整输出。
 
+##### 补充说明
+
 你提供的信息越全，别人越容易帮助你。如果你懒得提供详细信息，那也别指望别人愿意帮你了。
 
 ##### 典型反面行为：
