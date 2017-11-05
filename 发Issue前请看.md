@@ -4,11 +4,17 @@
 
 ### 发Issue前先做自我排查
 
+###### 常见情况
+
 绝大多数的不能连通情况，都是因为配置了不规范的iptables造成的。不能正常连通，请清空两端的iptables后重试。清空后记得用iptable-save检查，确保确实是清空了的。清空前请先备份。[彻底清空iptables的方法](https://serverfault.com/questions/200635/linux-iptables-best-way-to-clear-all-rules-leaving-anything-open)。
 
 还有一部分情况是因为你要访问的服务没有bind在0.0.0.0，请用netstat -nlp检查服务器的bind情况。
 
 还有一个常见的情况是，虚拟机的网卡不是桥接模式，或者没有手动指定桥接到的网卡，而是选择了“自动指定桥接到的网卡”；造成虚拟机桥接到了错误的网卡。
+
+###### 其他
+
+用nc/ncat测试本地到服务器的tcp和udp（双向），排除网路本身有问题的情况。
 
 仔细阅读readme.md，避免低级错误。
 
