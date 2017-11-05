@@ -1,8 +1,8 @@
 Welcome to the UDPspeeder wiki!
 
 ### 中文
-[[win10系统UDPspeeder+OpenVPN的完整设置]]
-
 [[发Issue前请看]]
+
+[[win10系统UDPspeeder+OpenVPN的完整设置]]
 
 [[用树莓派做路由器，搭建透明代理，加速游戏主机的网络]]
