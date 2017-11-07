@@ -48,7 +48,7 @@
 
 # 要求实现某个功能的Issue
 
-先用feature request标签搜索一下是否有人提过类似的需求，避免重复issue。
+先用`feature request`标签搜索一下是否有人提过类似的需求，避免重复issue。
 
 # 其他ISSUE
 
