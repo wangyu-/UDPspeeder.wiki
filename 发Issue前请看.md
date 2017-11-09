@@ -34,6 +34,8 @@
 
 贴出client和server端的`ip route` `ifconfig` `iptables-save` `netstat -nlp` `ip rule`的完整输出。
 
+贴出nc/ncat的测试命令，说明测试结果（双向可以收到数据/单向可以收到数据/收不到数据）。
+
 ##### 补充说明
 
 你提供的信息越全，别人越容易帮助你。如果你懒得提供详细信息，那也别指望别人愿意帮你了。
