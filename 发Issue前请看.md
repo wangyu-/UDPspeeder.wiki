@@ -1,6 +1,6 @@
 这篇文章适用于udp2raw、UDPspeeder和tinyFecVPN。
 
-# 通用ISSUE原则
+# 总体原则
 
 欢迎有一定技术基础和动手能力的人交流、讨论、提问；不欢迎伸手党和纯小白。
 
