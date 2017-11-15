@@ -56,6 +56,8 @@
 
 先用`feature request`标签搜索一下是否有人提过类似的需求，避免重复issue。
 
+不要发`支持windows/mac`一类的feature request，这个后续有计划。如果你急着用，可以用[这个](https://github.com/wangyu-/udp2raw-tunnel/releases/download/20171108.0/lede-17.01.2-x86_virtual_machine_image.zip)8m的虚拟机。
+
 ### 问题类ISSUE
 
 不要提README.md中已经明确说明了的问题。比如“这个软件支持Mac吗”。
