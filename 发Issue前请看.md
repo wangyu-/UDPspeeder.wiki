@@ -54,11 +54,11 @@
 
 ### 要求实现某个功能的Issue
 
-###### 先用`feature request`标签搜索一下是否有人提过类似的需求，避免重复issue。
+1. 先用`feature request`标签搜索一下是否有人提过类似的需求，避免重复issue。
 
-###### 不要发`支持windows/mac`一类的feature request，这个已经有计划。 
+2. 不要发`支持windows/mac`一类的feature request，这个已经有计划。 
 
-如果你急着用，可以用虚拟机运行。更好的办法是买一个树莓派或者能刷OpenWRT的路由器，把udp2raw/UDPspeeder/tinyFecVPN运行在路由器上，这样只需要一次配置就可以支持 windows/mac/android/ios/游戏主机 等的全部平台。
+对于2。 如果你急着用，可以用虚拟机运行。更好的办法是买一个树莓派或者能刷OpenWRT的路由器，把udp2raw/UDPspeeder/tinyFecVPN运行在路由器上，这样只需要一次配置就可以支持 windows/mac/android/ios/游戏主机 等的全部平台。
 
 ### 问题类ISSUE
 
