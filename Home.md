@@ -5,7 +5,7 @@ Welcome to the UDPspeeder wiki!
 
 [[使用经验]]
 
-[[--mode和--mtu选项]]
+[[--mode选项和--mtu选项]]
 
 [[win10系统UDPspeeder+OpenVPN的完整设置]]
 
