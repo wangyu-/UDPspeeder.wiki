@@ -11,7 +11,7 @@ Welcome to the UDPspeeder wiki!
 
 [[用树莓派做路由器，搭建透明代理，加速游戏主机的网络]]
 
-[[彻底清空iptables]]
+[[清空iptables的方法]]
 
 [[废弃的wiki内容]]
 
