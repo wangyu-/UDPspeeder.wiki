@@ -16,7 +16,7 @@
 
 ###### 其他
 
-排除网路本身的问题，比如可以使用nc/ncat测试本地到服务器的tcp和udp连接（双向）。
+排除网路本身的问题，比如用ssh测试本地到服务器的tcp连接是否正常、使用nc/ncat测试本地到服务器的udp的连接是否正常(是否可以双向发送数据)。
 
 仔细阅读README.md，避免低级错误。
 
@@ -30,7 +30,7 @@
 
 详细描述自己的client和server都是什么机器，普通电脑、VPS、docker、虚拟机或是树莓派、openwrt路由器。
 
-描述自己的client和server的网络情况,电信/网通/移动还是公司内网；如果是VPS的话，说明服务商和机房。
+描述自己的client和server的网络情况,电信/网通/移动还是公司内网；如果是VPS的话，说明服务商、机房、套餐等信息。
 
 在软件两端加上--log-level 5和--log-position，贴出client和server端的完整命令和log；说明软件的版本。如果用了openvpn之类的需要配置文件的软件，贴出完整配置文件。
 
@@ -54,7 +54,7 @@
 
 先用`feature request`标签搜索一下是否有人提过类似的需求，避免重复issue。
 
-不要发`支持windows/mac`一类的feature request，这个已经有计划。（如果你急着用，可以用虚拟机运行。更好的办法是买一个树莓派或者能刷OpenWRT的路由器，把UDPspeeder等运行在路由器上，这样只需要一次配置就可以支持 windows/mac/android/ios/游戏主机 等的全部平台）
+不要发`支持windows/mac`一类的feature request，这个已经有计划了，以后会支持。（如果你急着用，可以用虚拟机运行。更好的办法是买一个树莓派或者能刷OpenWRT的路由器，把UDPspeeder等运行在路由器上，这样只需要一次配置就可以支持 windows/mac/android/ios/游戏主机 等的全部平台）
 
 ### 问题类ISSUE
 
