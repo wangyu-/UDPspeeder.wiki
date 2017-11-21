@@ -5,6 +5,8 @@ Welcome to the UDPspeeder wiki!
 
 [[使用经验]]
 
+[[推荐设置]]
+
 [[FAQ]]
 
 [[mode和mtu选项]]
