@@ -8,7 +8,7 @@
 
 ###### 常见情况
 
-绝大多数的不能连通情况，都是因为配置了不规范的iptables造成的。不能正常连通，请清空两端的iptables后重试。清空后记得用iptable-save检查，确保确实是清空了的。清空前请先备份。[彻底清空iptables的方法](https://serverfault.com/questions/200635/linux-iptables-best-way-to-clear-all-rules-leaving-anything-open)。
+绝大多数的不能连通情况，都是因为配置了不规范的iptables造成的。不能正常连通，请清空两端的iptables后重试。清空后记得用iptable-save检查，确保确实是清空了的。清空前请先备份。[清空iptables的方法](https://github.com/wangyu-/tinyFecVPN/wiki/%E6%B8%85%E7%A9%BAiptables%E7%9A%84%E6%96%B9%E6%B3%95)。
 
 还有一部分情况是因为你要访问的服务没有bind在0.0.0.0，请用netstat -nlp检查服务器的bind情况。
 
