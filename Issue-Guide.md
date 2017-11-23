@@ -4,7 +4,7 @@ This Issue Guide applies to udp2raw/UDPspeeder/tinyFecVPN
 #### Before posting a connection issue
 1. Fully clear your iptables rules and re-try
 2. Make sure your service binds at `0.0.0.0`
-3. If you are using a virtual machine, make sure network card of virtual machine runs at **bridged mode**.
+3. If you are using a virtual machine, make sure your network card of virtual machine runs at **bridged mode**.
 
 #### Posting a connection issue
 Its suggested to provide following information:
