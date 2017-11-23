@@ -1,5 +1,6 @@
 Welcome to the UDPspeeder wiki!
-
+### English
+[[Issue Guide]]
 ### 中文
 [[发Issue前请看]]
 
