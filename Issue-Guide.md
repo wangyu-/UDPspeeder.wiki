@@ -7,7 +7,7 @@ This Issue Guide applies to udp2raw/UDPspeeder/tinyFecVPN
 3. If you are using a virtual machine, make sure your network card of virtual machine runs at **bridged mode**.
 
 #### Posting a connection issue
-Its suggested to provide following information:
+Its suggested to provide the following information:
 1. full parameters of udp2raw/UDPspeeder/tinyFecVPN
 2. full output of `ip route` `ifconfig` `iptables-save` `netstat -nlp` `ip rule`
 
