@@ -7,3 +7,7 @@ UDPspeeder不能降低网络的物理延迟。网络的物理延迟取决VPS的�
 ## 如何确认网络是否被UDPspeeder加速？
 
 可以在client和server端加上--report 10选项，生成数据发送和接受报告，观察是否有数据流过UDPspeeder,流量是否符合预期等等。
+
+## 如何后台运行
+
+搜一下 screen/tmux/nohup 中任意一个的用法
