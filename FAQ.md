@@ -10,4 +10,4 @@ UDPspeeder不能降低网络的物理延迟。网络的物理延迟取决VPS的�
 
 ## 如何后台运行
 
-Goolge一下 screen/tmux/nohup 中任意一个的用法
+Google一下 screen/tmux/nohup 中任意一个的用法
