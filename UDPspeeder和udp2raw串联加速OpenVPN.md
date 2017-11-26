@@ -4,7 +4,7 @@
 
 #连接拓扑图：
 
-`OpenVPN client--->UDPspeeder client--->udp2raw client-------------------------------------------------------------------->udp2raw server--->UDPspeeder server--->OpenVPN server`
+`OpenVPN client--->UDPspeeder client--->udp2raw client-------------------------------------------------->udp2raw server--->UDPspeeder server--->OpenVPN server`
 
 # UDPspeeder和udp2raw命令
 
