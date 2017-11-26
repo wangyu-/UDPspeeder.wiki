@@ -17,7 +17,6 @@
 ```
 
 #### 在本地linux执行
-assume server ip is 45.66.77.88
 ```
 ./udp2raw_amd64 -c -l127.0.0.1:8854 -r 45.66.77.88:8855 -k "passwd" --raw-mode faketcp -a
 ./speederv2     -c -l0.0.0.0:3333 -r 127.0.0.1:8854 -f20:10 --mode 0
