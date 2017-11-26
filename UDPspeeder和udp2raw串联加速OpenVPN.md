@@ -6,7 +6,7 @@
 
 ## UDPspeeder和udp2raw命令
 
-假设你已经在VPS上配置好了OpenVPN，OpenVPN Server监听在udp的7777端口。假设VPS的IP是44.55.66.77。
+假设你已经在VPS上配置好了OpenVPN，OpenVPN Server监听在udp的7777端口。假设VPS的IP是45.66.77.88。
 
 #### 在VPS端执行
 ```
