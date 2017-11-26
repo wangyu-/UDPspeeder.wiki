@@ -22,6 +22,9 @@
 ./speederv2     -c -l0.0.0.0:3333 -r 127.0.0.1:8854 -f20:10 --mode 0
 ```
 
+#### 效果
+经过以上配置以，你在本地linux上用OpenVPN client去连127.0.0.1:3333，就可以成功连上了。OpenVPN双向流量都会被udp2raw和UDPspeeder加速。
+
 # OpenVPN的配置文件
 
 OpenVPN的配置可以参考这个文章，这里不再累述：
