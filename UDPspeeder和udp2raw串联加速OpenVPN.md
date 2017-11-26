@@ -23,13 +23,15 @@
 #### 效果
 经过以上配置，你在本地linux上用OpenVPN Client去连127.0.0.1:3333，就可以成功连上了，已经可以透过OpenVPN ping通VPS。经过OpenVPN的双向流量都会被udp2raw和UDPspeeder加速。
 
-## OpenVPN的配置
+
+## 其他
+
+###### udp2raw的repo
+
+https://github.com/wangyu-/udp2raw-tunnel
+
+###### OpenVPN的配置
 
 OpenVPN的配置可以参考这个文章，这里不再累述：
 
 https://github.com/wangyu-/UDPspeeder/blob/master/doc/udpspeeder_openvpn.md
-
-## 其他
-###### udp2raw的repo:
-
-https://github.com/wangyu-/udp2raw-tunnel
