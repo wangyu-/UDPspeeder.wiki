@@ -35,3 +35,8 @@ https://github.com/wangyu-/udp2raw-tunnel
 OpenVPN的配置可以参考这个文章，这里不再累述：
 
 https://github.com/wangyu-/UDPspeeder/blob/master/doc/udpspeeder_openvpn.md
+
+#### 如何配置iptables和路由规则，透明重定向流量
+
+可以参考这个文章，不再累述：
+https://github.com/wangyu-/tinyFecVPN/wiki/tinyFecVPN运行在linux上，透明加速linux本机的网络
