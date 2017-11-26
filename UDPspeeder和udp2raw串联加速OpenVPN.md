@@ -28,3 +28,8 @@
 OpenVPN的配置可以参考这个文章，这里不再累述：
 
 https://github.com/wangyu-/UDPspeeder/blob/master/doc/udpspeeder_openvpn.md
+
+## 其他
+###### udp2raw的repo:
+
+https://github.com/wangyu-/udp2raw-tunnel
