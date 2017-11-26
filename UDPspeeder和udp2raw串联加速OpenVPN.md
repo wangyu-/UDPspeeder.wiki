@@ -1,8 +1,8 @@
 这里演示用UDPspeeder和udp2raw串联加速OpenVPN，假设本地主机和VPS都是linux系统。
 
-## 连接拓扑图：
-
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/udp2rawudpspeeder.PNG)
+
+(图本身分辨率很高，如果看不清楚，请单独打开图片查看)
 
 ## UDPspeeder和udp2raw命令
 
