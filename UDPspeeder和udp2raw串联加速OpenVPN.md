@@ -21,7 +21,7 @@
 ```
 
 #### 效果
-经过以上配置以，你在本地linux上用OpenVPN Client去连127.0.0.1:3333，就可以成功连上了，已经可以透过OpenVPN ping通VPS。经过OpenVPN的双向流量都会被udp2raw和UDPspeeder加速。
+经过以上配置，你在本地linux上用OpenVPN Client去连127.0.0.1:3333，就可以成功连上了，已经可以透过OpenVPN ping通VPS。经过OpenVPN的双向流量都会被udp2raw和UDPspeeder加速。
 
 ## OpenVPN的配置文件
 
