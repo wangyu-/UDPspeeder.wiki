@@ -1,7 +1,7 @@
 Welcome to the UDPspeeder wiki!
-### English
+## English
 [[Issue Guide]]
-### 中文
+## 中文
 [[发Issue前请看]]
 
 [[使用经验]]
@@ -11,6 +11,10 @@ Welcome to the UDPspeeder wiki!
 [[FAQ]]
 
 [[mode和mtu选项]]
+
+[[废弃的wiki内容]]
+
+#### 应用实例
 
 [[win10系统UDPspeeder+OpenVPN的完整设置]]
 
@@ -22,5 +26,5 @@ Welcome to the UDPspeeder wiki!
 
 [[UDPspeeder和udp2raw串联加速OpenVPN]]
 
-[[废弃的wiki内容]]
+
 
