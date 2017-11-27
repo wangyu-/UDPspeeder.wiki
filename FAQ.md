@@ -27,3 +27,5 @@ nohup ./speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd" --mode 0 -f2:
 ```
 /完整路径/speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd" --mode 0 -f2:4 -q1 >speederv2.log &
 ```
+
+一般这样就可以了，如果遇到了问题请自行google`/etc/rc.local`的用法。
