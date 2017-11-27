@@ -23,7 +23,7 @@ Download and import `lede-17.01.2-x86_virtual_machine_image.zip`,Its less than 1
 
 Run speederv2_x86 inside the virtual machine(make sure network adapter of this virtual machine runs at bridged mode).
 
-NOTE: you can copy speederv2 into the virtual machine by using scp.
+NOTE: you can copy speederv2_x86 into the virtual machine by using scp.
 
 ### Other Linux-based Device
 You have to build by yourself. Check:
