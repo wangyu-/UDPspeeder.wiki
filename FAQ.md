@@ -8,7 +8,7 @@ UDPspeeder不能降低网络的物理延迟。网络的物理延迟取决VPS的�
 
 可以在client和server端加上--report 10选项，生成数据发送和接受报告，观察是否有数据流过UDPspeeder,流量是否符合预期等等。
 
-## 如何后台运行
+## 如何后台运行(ssh关闭后程序继续运行)
 
 Google一下 nohup/screen/tmux中任意一个的用法
 
