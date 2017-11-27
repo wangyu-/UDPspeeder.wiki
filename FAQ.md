@@ -18,7 +18,9 @@ Google一下 nohup/screen/tmux中任意一个的用法
 nohup ./speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd" --mode 0 -f2:4 -q1 >speederv2.log &
 ```
 
-一般linux发行版都自带nohup；如果你的没有带，请自行安装。如果需要停掉speederv2，使用`killall speederv2`就可以了。
+一般linux发行版都自带nohup；如果你的没有带，请自行安装。
+
+如果需要停掉speederv2，使用`killall speederv2`就可以了。
 
 ## 如何开启启动
 
