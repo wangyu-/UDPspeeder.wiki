@@ -15,4 +15,4 @@
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin1.jpg)
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin2.jpg)
 
-注意：必须在路由器端开启游戏模式。
+另外，必须在路由器端开启游戏模式，才能使用UDPspeeder和udp2raw。
