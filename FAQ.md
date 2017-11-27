@@ -22,10 +22,13 @@ nohup ./speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd" --mode 0 -f2:
 
 ## 如何开启启动
 
-在`/etc/rc.local`里加入
+在`/etc/rc.local`里加入：
 
 ```
+sleep 15  ##建议增加这条命令，延迟启动，避免一些奇怪问题
 /完整路径/speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd" --mode 0 -f2:4 -q1 >speederv2.log &
 ```
+
+如果文件内有`exit 0`之类的语句，需要把以上命令加在`exit 0`前面一行。
 
 一般这样就可以了，如果遇到了问题请自行google`/etc/rc.local`的用法。
