@@ -6,6 +6,10 @@
 ./udp2raw_amd64 -s -l0.0.0.0:4097 -r 127.0.0.1:4096  -a -k "passwd" --raw-mode faketcp
 ```
 
+需要2条命令同时运行，具体方法可以google一下screen/tmux/nohup中任意一个的使用方式。
+
+如果你实在不明白，可以开2个ssh，同时运行2条命令，并且不要关闭ssh串口。
+
 # 路由器端配置
 
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin1.jpg)
