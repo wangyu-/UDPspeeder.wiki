@@ -29,5 +29,6 @@ Welcome to the UDPspeeder wiki!
 
 [[UDPspeeder和udp2raw串联加速OpenVPN]]
 
+[[koolshare版梅林固件UDPspeeder和udp2raw串联的完整设置]]
 
 
