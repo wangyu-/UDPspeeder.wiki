@@ -6,7 +6,9 @@
 ./udp2raw_amd64 -s -l0.0.0.0:4097 -r 127.0.0.1:4096  -a -k "密码" --raw-mode faketcp
 ```
 
-#路由器端配置
+# 路由器端配置
 
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin1.jpg)
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin2.jpg)
+
+注意：必须在路由器端开启游戏模式。
