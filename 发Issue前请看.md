@@ -78,13 +78,13 @@ YouTube速度可以贴出作为参考，但是不可以作为依据。请用专�
 
 准确描述udp2raw/UDPspeeder/tinyFecVPN，如果对表达能力没有信心，建议直接贴出相关命令。
 
-### 要求实现某个功能的Issue
+## 要求实现某个功能的Issue
 
 先用`feature request`标签搜索一下是否有人提过类似的需求，避免重复issue。
 
 不要发`支持windows/mac`一类的feature request，这个已经有计划了，以后会支持。（如果你急着用，可以用虚拟机运行。更好的办法是买一个树莓派或者能刷OpenWRT的路由器，把UDPspeeder等运行在路由器上，这样只需要一次配置就可以支持 windows/mac/android/ios/游戏主机 等的全部平台）
 
-### 问题类ISSUE
+## 问题类ISSUE
 
 不要提README.md中已经明确说明了的问题。比如“这个软件支持Mac吗”。
 
