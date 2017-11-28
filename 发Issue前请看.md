@@ -64,7 +64,7 @@ YouTube速度可以贴出作为参考，但是不可以作为依据。请用专�
 
 2. 默认设置下chrome可能走TCP也可能走QUIC,很多人都搞不清楚连接到底是走了哪个协议
 
-3. YouTube服务器自带BBR协议。如果你用的是VPN方式，你的TCP连接能从BBR收益；但是如果你用的是$\*\*\*方式，TCP连接就不能从YouTube上部署的BBR收益（只能从VPS上部署的BBR收益）。 也会造成困惑。
+3. YouTube服务器自带BBR协议。如果你用的是VPN方式，你的TCP连接能从youtube上部署的BBR收益（而不可以从VPS上部署的BBR受益）；但是如果你用的是$\*\*\*方式，TCP连接就不能从YouTube上部署的BBR收益（却可以从VPS上部署的BBR收益）。 也会造成困惑。
 
 ###### 不接受iper3 3.2版本以下的UDP测试数据
 
