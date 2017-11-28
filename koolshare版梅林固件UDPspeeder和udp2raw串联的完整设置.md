@@ -1,7 +1,7 @@
 这里演示在koolshare版梅林固件上用UDPspeeder和udp2raw串联、加速游戏的完整设置
 
 ## VPS端配置
-8000改成你自己的端口
+需要把8000改成你自己的端口
 ```
 ./speederv2_amd64 -s -l0.0.0.0:4096 -r127.0.0.1:8000   -k "passwd" --mode 0 -f2:4 -q1           
 ./udp2raw_amd64 -s -l0.0.0.0:4097 -r 127.0.0.1:4096  -a -k "passwd" --raw-mode faketcp
