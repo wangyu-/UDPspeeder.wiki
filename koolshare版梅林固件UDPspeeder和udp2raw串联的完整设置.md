@@ -1,13 +1,11 @@
 这里演示在koolshare版梅林固件上用UDPspeeder和udp2raw串联、加速游戏的完整设置
 
 ## VPS端配置
+8000改成你自己的端口
 ```
 ./speederv2_amd64 -s -l0.0.0.0:4096 -r127.0.0.1:8000   -k "passwd" --mode 0 -f2:4 -q1           
-#8000改成你自己的端口
-
 ./udp2raw_amd64 -s -l0.0.0.0:4097 -r 127.0.0.1:4096  -a -k "passwd" --raw-mode faketcp
 ```
-
 需要同时运行2条命令，具体方法可以google一下screen/tmux/nohup中任意一个的使用方式。
 
 如果你实在不明白，可以开2个ssh，同时运行2条命令，并且不要关闭ssh串口。
