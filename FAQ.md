@@ -34,3 +34,12 @@ sleep 15  ##建议增加这条命令，延迟启动，避免一些奇怪问题
 如果文件内有`exit 0`之类的语句，需要把以上命令加在`exit 0`前面一行。
 
 一般这样就可以了，如果遇到了问题请自行google`/etc/rc.local`的用法。
+
+## lede虚拟机如何安装软件
+比如安装iperf3
+```
+opkg update
+opkg install iperf3
+```
+
+另外，也可以尝试 [这个](https://github.com/wangyu-/files/releases/download/files/lede-17.01.2-x86_with_more_packages.zip) 虚拟机文件，自带了更多的软件包(体积更大)
