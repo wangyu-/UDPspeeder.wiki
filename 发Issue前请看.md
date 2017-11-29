@@ -26,6 +26,8 @@
 
 “这个环境kcptun能用，可是UDPspeeder用不了，绝对不是环境的问题”  (同上)
 
+因为不读README.md产生低级错误。比如README.md里面已经明确说了udp2raw只能转发udp，然而还是有人问“为什么我配好了udp2raw却无法转发ssh”。
+
 #### 在ISSUE中有效描述自己的环境、命令和遇到的问题
 
 详细描述自己的client和server都是什么机器，普通电脑、VPS、docker、虚拟机或是树莓派、openwrt路由器。
@@ -47,9 +49,6 @@
 ###### 反面行为：
 
 “我全都是按照教程做的，可是就是不好使”, 然而就是不提供任何有价值的信息。
-
-因为不读README.md产生低级错误。比如README.md里面已经明确说了udp2raw只能转发udp，然而还是有人问“为什么我配好了udp2raw却无法转发ssh”。
-
 
 ## 连接速度相关的ISSUE
 
