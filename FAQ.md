@@ -36,7 +36,7 @@ sleep 15  ##建议增加这条命令，延迟启动，避免一些奇怪问题
 一般这样就可以了，如果遇到了问题请自行google`/etc/rc.local`的用法。
 
 ## lede虚拟机如何安装软件
-以安装iperf3和nohup为例
+以安装iperf3和nohup为例:
 ```
 opkg update
 opkg install iperf3
