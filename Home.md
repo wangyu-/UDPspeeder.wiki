@@ -29,7 +29,7 @@ Welcome to the UDPspeeder wiki!
 
 [[UDPspeeder和udp2raw串联加速OpenVPN]]
 
-[[koolshare版梅林路由器应用实例]]
+[[koolshare版梅林固件路由器应用实例]]
 
 
 
