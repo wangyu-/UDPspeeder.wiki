@@ -83,6 +83,8 @@ YouTube速度可以贴出作为参考，但是不可以作为依据。请用专�
 
 不要发`支持windows/mac`一类的feature request，这个已经有计划了，以后会支持。（如果你急着用，可以用虚拟机运行。更好的办法是买一个树莓派或者能刷OpenWRT的路由器，把UDPspeeder等运行在路由器上，这样只需要一次配置就可以支持 windows/mac/android/ios/游戏主机 等的全部平台）
 
+ipv6支持也有计划，所以也不要发ipv6支持类的issue了。
+
 ## 问题类ISSUE
 
 不要提README.md中已经明确说明了的问题。比如“这个软件支持Mac吗”。
