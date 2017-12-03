@@ -50,7 +50,7 @@ opkg install coreutils-nohup
 #! /bin/sh
 while true
 do
-./udpspeeder ....
+./speederv2 ....
 sleep 5
 done
 ```
