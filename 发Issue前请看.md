@@ -53,6 +53,9 @@
 ## 连接速度相关的ISSUE
 
 #### 发ISSUE前请注意
+###### 关注CPU占用
+如果速度不符合预期，先检查CPU占用率。如果CPU占用率接近100%，调整参数后重新测试。对于udp2raw,降低加密等级可以节省CPU；对于UDPspeeder/tinyFecVPN降低FEC分组大小可以节省CPU(分组大小等于`-f x:y`中的x+y)。
+
 ###### 不接受以YouTube速度作为依据的ISSUE
 
 YouTube速度可以贴出作为参考，但是不可以作为依据。请用专业的测速网站测速，或者下载大文件/scp大文件，或者用iperf3
