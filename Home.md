@@ -5,7 +5,7 @@ Welcome to the UDPspeeder wiki!
 [[How to choose a binary for your device]]
 
 ## 中文
-[[发Issue前请看]]
+[Issue指南/Issue Guide](https://github.com/wangyu-/UDPspeeder/wiki/发Issue前请看)
 
 [[使用经验]]
 
