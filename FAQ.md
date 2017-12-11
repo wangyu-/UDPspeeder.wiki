@@ -43,7 +43,7 @@ opkg install iperf3
 opkg install coreutils-nohup
 ```
 
-另外，也可以尝试 [这个](https://github.com/wangyu-/files/releases/download/files/lede-17.01.2-x86_with_more_packages.zip) 虚拟机文件，自带了常用的软件包(体积更大)
+另外，也可以尝试 [这个](https://github.com/wangyu-/files/releases/download/files/lede-17.01.2-x86_with_more_packages.zip) 虚拟机文件，预装了常用的软件包(体积更大)
 
 ## 如何在连接失败后不退出，而是继续重试
 ```
