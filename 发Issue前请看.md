@@ -1,3 +1,5 @@
+# ≪Issue指南≫
+
 这篇文章适用于udp2raw、UDPspeeder和tinyFecVPN。
 
 # 对于任何ISSUE
@@ -7,6 +9,8 @@
 ISSUE内容中不允许出现`ss`、`ssr`、`翻墙`等关键词。
 
 ISSUE不限于`提问`，允许发`教程` `经验分享` `效果反馈`等类型的ISSUE。
+
+在ISSUE中说明你已阅读本Issue指南。
 
 ## 可能导致ISSUE被忽略的行为
 
