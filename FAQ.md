@@ -4,7 +4,7 @@ UDPspeeder的主要功能是降低丢包率。UDPspeeder可以降低由重传引
 
 UDPspeeder不能降低网络的物理延迟。网络的物理延迟取决VPS的地理位置和线路。
 
-## 如何确认网络是否被UDPspeeder加速？
+## 如何确认网络的流量是否经过UDPspeeder？
 
 可以在client和server端加上--report 10选项，生成数据发送和接受报告，观察是否有数据流过UDPspeeder,流量是否符合预期等等。
 
