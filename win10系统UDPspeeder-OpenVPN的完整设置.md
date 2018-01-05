@@ -116,7 +116,7 @@ iptables -t nat -A POSTROUTING -s 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
 
 ### 其它可能会遇到的问题
 
-ISSUE中多次有人遇到了openvpn连接以后，ping不通虚拟机的问题。疑似是openvpn `push "redirect-gateway def1"`选项的BUG（不过我自己没有遇到过，有可能这个BUG跟openvpn的版本有关）。问题细节可以看 [这里](https://github.com/wangyu-/UDPspeeder/issues/108)
+ISSUE中多次有人遇到了openvpn连接以后，ping不通虚拟机的问题。疑似是openvpn `push "redirect-gateway def1"`选项的BUG（不过我自己没有遇到过，有可能这个BUG跟openvpn的版本有关）。问题细节可以看 [这里](https://github.com/wangyu-/UDPspeeder/issues/108) 。
 
 去掉openvpn `push "redirect-gateway def1"`，手动添加路由规则可以解决。
 
