@@ -122,8 +122,8 @@ ISSUE中多次有人遇到了openvpn连接以后，ping不通虚拟机的问题�
 
 ##### 手动添加路由的方法：
 
-用管理员权限开个cmd，执行
+用管理员权限打开一个cmd窗口，执行
 ```
-route ADD 0.0.0.0 MASK 128.0.0.0 10.8.0.1    ### 10.8.0.1改成你的openvpn server的ip。是openvpn的内网IP,不是公网IP。
-route ADD 128.0.0.0 MASK 128.0.0.0 10.8.0.1  ### 同上
+route ADD 0.0.0.0 MASK 128.0.0.0 10.222.2.1    ### 10.222.2.1改成你的openvpn server的ip。是openvpn的内网IP,不是公网IP。
+route ADD 128.0.0.0 MASK 128.0.0.0 10.222.2.1  ### 同上
 ```
