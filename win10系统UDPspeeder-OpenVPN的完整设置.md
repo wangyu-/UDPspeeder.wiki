@@ -114,3 +114,15 @@ iptables -t nat -A POSTROUTING -s 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
 
 唯一遇到的问题是，貌似win 10上的dns设置有点BUG，win 10总是用我无线网卡上的DNS查域名，获得到了被污染的地址，打不开google系的网站；我把无线网卡的DNS改成1.1.1.1(一个无效的值)，强制windows不用无线网卡查DNS，然后就完全正常了。
 
+### 常见问题
+ISSUE中有至少3个人遇到了openvpn连接以后，ping不通虚拟机的问题。疑似是openvpn `push "redirect-gateway def1"`选项的BUG。（不过我自己没有遇到过，有可能这个BUG跟openvpn的版本有关）
+
+去掉openvpn `push "redirect-gateway def1"`，手动添加路由规则可以解决。
+
+###### 手动添加路由的方法
+
+用管理员权限开个cmd，执行
+```
+route ADD 0.0.0.0 MASK 128.0.0.0 10.8.0.1    ### 10.8.0.1改成你的openvpn server的ip。是openvpn的内网IP,不是公网IP。
+route ADD 128.0.0.0 MASK 128.0.0.0 10.8.0.1  ### 同上
+```
