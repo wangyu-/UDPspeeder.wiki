@@ -120,7 +120,7 @@ ISSUE中多次有人遇到了openvpn连接以后，ping不通虚拟机的问题�
 
 去掉openvpn `push "redirect-gateway def1"`，手动添加路由规则可以解决。
 
-###### 手动添加路由的方法
+##### 手动添加路由的方法：
 
 用管理员权限开个cmd，执行
 ```
