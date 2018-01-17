@@ -98,7 +98,7 @@ VPS里的UDPspeeder命令：
 ```
 虚拟机里的UDPspeeder命令：
 ```
-./speederv2_x86  -c -r45.76.100.53:8855 -l0.0.0.0:1234  --mode 0  --report 20
+./speederv2_x86  -c -r44.55.66.77:8855 -l0.0.0.0:1234  --mode 0  --report 20
 ```
 
 VPS里全部的网络设置如下：
