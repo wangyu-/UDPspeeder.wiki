@@ -104,7 +104,7 @@ VPS里的UDPspeeder命令：
 VPS里全部的网络设置如下：
 ```
 echo 1 >/proc/sys/net/ipv4/ip_forward
-iptables -t nat -A POSTROUTING -s 10.222.0.0/16 ! -d 10.222.0.0/16 -j SNAT --to-source 44.55.66.77
+iptables -t nat -A POSTROUTING -s 10.222.0.0/16 ! -d 10.222.0.0/16 -j MASQUERADE
 ```
 虚拟机上没有做过任何网络设置。windows上除了后面会说到的dns设置，没有任何其他网络设置。
 
