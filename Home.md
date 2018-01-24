@@ -15,7 +15,7 @@ Welcome to the UDPspeeder wiki!
 
 [[mode和mtu选项]]
 
-[[丢包率计算公式]]
+[[丢包率计算]]
 
 [[废弃的wiki内容]]
 
