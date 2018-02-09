@@ -4,6 +4,8 @@ Welcome to the UDPspeeder wiki!
 
 [[How to choose a binary for your device]]
 
+[UDPspeeder OpenWRT/LEDE makefile](https://github.com/WouldChar/openwrt-udp2raw-speeder)
+
 ## 中文
 [Issue指南/Issue Guide](https://github.com/wangyu-/UDPspeeder/wiki/发Issue前请看)
 
