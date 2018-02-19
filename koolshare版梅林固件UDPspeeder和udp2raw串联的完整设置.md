@@ -13,7 +13,7 @@
 ## 路由器端配置
 
 ![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin1.jpg)
-![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin2.jpg)
+![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin3.jpg)
 
 另外，必须在路由器端开启游戏模式，才能使用UDPspeeder和udp2raw。
 
