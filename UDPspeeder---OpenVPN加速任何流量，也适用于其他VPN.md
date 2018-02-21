@@ -1,5 +1,5 @@
 #### UDPspeeder + OpenVPN加速任何流量，也适用于其他VPN
-![image0](/images/Capture2.PNG)
+![image0](https://github.com/wangyu-/UDPspeeder/images/Capture2.PNG)
 
 可以和BBR/锐速叠加，不过BBR/锐速部署在VPS上只对本地和VPS间的流量有效，对本地和第三方服务器间的流量无效。
 
