@@ -6,6 +6,8 @@ Welcome to the UDPspeeder wiki!
 
 [UDPspeeder OpenWRT/LEDE makefile](https://github.com/WouldChar/openwrt-udp2raw-speeder)
 
+[[UDPspeeder + openvpn config guide]]
+
 ## 中文
 [Issue指南/Issue Guide](https://github.com/wangyu-/UDPspeeder/wiki/发Issue前请看)
 
