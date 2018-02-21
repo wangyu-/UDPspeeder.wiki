@@ -27,7 +27,7 @@ Welcome to the UDPspeeder wiki!
 
 [[UDPspeeder + kcptun/finalspeed + $$ 同时加速tcp和udp流量]]
 
-[[#### UDPspeeder + openvpn + $*** 混合方案，也适用于其他VPN]]
+[[UDPspeeder + openvpn + $$ 混合方案，也适用于其他VPN]]
 
 #### 应用实例（具体配置）
 
