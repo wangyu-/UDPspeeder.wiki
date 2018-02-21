@@ -21,7 +21,15 @@ Welcome to the UDPspeeder wiki!
 
 [[废弃的wiki内容]]
 
-#### 应用实例
+#### 应用(侧重原理)
+
+[[UDPspeeder + OpenVPN加速任何流量，也适用于其他VPN]]
+
+[[UDPspeeder + kcptun/finalspeed + $$ 同时加速tcp和udp流量]]
+
+[[#### UDPspeeder + openvpn + $*** 混合方案，也适用于其他VPN]]
+
+#### 应用实例（具体配置）
 
 [[win10系统UDPspeeder+OpenVPN的完整设置]]
 
