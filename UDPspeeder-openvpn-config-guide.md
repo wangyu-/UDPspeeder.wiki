@@ -97,7 +97,7 @@ You need to add a route exception for your remote server ip at client side. Othe
 
 For example, depend on your network environment, the command may looks like:
 ```
-ip route add 44.55.66.77 via <your_gateway>
+ip route add 44.55.66.77 via 192.168.1.1       #change 44.55.66.77 to your openvpn server's ip, 192.168.1.1 to your gateway
 ```
 (run at client side)
 
