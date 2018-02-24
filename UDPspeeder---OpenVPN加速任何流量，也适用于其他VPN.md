@@ -9,6 +9,6 @@ Linux具体配置: [UDPspeeder + openvpn config guide](/doc/udpspeeder_openvpn.m
 
 Windows具体配置: [win10系统UDPspeeder+OpenVPN的完整设置](https://github.com/wangyu-/UDPspeeder/wiki/win10系统UDPspeeder-OpenVPN的完整设置)
 
-如果UDPspeeder + OpenVPN对你来说显得太麻烦了，你可以尝试一下tinyFecVPN,一个集成了UDPspeeder功能的VPN:
+如果UDPspeeder + OpenVPN对你来说显得太麻烦了，你可以尝试一下tinyfecVPN,一个集成了UDPspeeder功能的VPN:
 
-https://github.com/wangyu-/tinyFecVPN/
+https://github.com/wangyu-/tinyfecVPN/
