@@ -1,4 +1,4 @@
-这篇文章(≪Issue指南≫)适用于udp2raw、UDPspeeder和tinyFecVPN。
+这篇文章（Issue指南)适用于udp2raw、UDPspeeder和tinyFecVPN。
 
 # 对于任何ISSUE
 
