@@ -88,6 +88,7 @@ txqueuelen 4000     ##### suggested
 ```
 ##### Note1:
 to redirect all traffic,check:
+
 https://github.com/wangyu-/tinyfecVPN/wiki/redirect-all-traffic-through-tinyfecVPN
 ##### Note2:
 To redirect all traffic you can also use the `redirect-gateway` option of OpenVPN, but you still need an extra step.
