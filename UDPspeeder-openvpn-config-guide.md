@@ -91,7 +91,7 @@ to redirect all traffic,check:
 
 https://github.com/wangyu-/tinyfecVPN/wiki/redirect-all-traffic-through-tinyfecVPN
 ##### Note2:
-To redirect all traffic you can also use the `redirect-gateway` option of OpenVPN, but you need an extra step.
+At client side, to redirect all traffic you can also use the `redirect-gateway` option of OpenVPN, but you need an extra step.
 
 You need to add a route exception for your remote server ip at client side. Otherwise OpenVPN may hijack UDPspeeder 's traffic.
 
