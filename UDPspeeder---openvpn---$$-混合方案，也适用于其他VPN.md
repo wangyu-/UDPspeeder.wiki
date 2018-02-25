@@ -8,4 +8,4 @@
 
 可以和BBR/锐速叠加，BBR/锐速只要部署在VPS上就有效。
 
-也可以用[tinyFecVPN](https://github.com/wangyu-/tinyFecVPN/) + $\*\*\* ，配置起来更简单。
+也可以用[tinyfecVPN](https://github.com/wangyu-/tinyfecVPN/) + $\*\*\* ，配置起来更简单。
