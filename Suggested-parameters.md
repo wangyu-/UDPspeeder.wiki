@@ -21,7 +21,9 @@ Sends 4 redundant packets for every 2 packets, with extra round-trip latency of 
 ./speederv2 -c -l0.0.0.0:3333 -r44.55.66.77:4096 -k "passwd"  -f2:4 --timeout 1
 ```
 
-You can also change `-f2:4` to `-f2:2`，if you network quality is not too poor. I strongly suggest you to not change the `2` in `-f2:x`.
+You can also change `-f2:4` to `-f2:2`，if you network quality is not too poor. 
+
+I strongly suggest you to not change the `2` in `-f2:x`, the reason will be explained later.
 
 ## make compromise
 
