@@ -45,6 +45,6 @@ Welcome to the UDPspeeder wiki!
 
 [[koolshare版梅林固件路由器应用实例]]
 
+#### 第三方文章
 
-
-
+[UDPSpeeder等配合SSTap进行网游加速](https://burgertown.site/2017/12/25/Speeder/)
