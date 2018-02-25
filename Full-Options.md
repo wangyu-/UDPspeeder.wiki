@@ -1,4 +1,3 @@
-# Advanced Topic
 ### Full Options
 ```
 UDPspeeder V2
