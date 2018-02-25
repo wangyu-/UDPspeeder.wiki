@@ -86,20 +86,26 @@ sndbuf 2000000      ##### important
 rcvbuf 2000000      ##### important
 txqueuelen 4000     ##### suggested
 ```
-##### Note1:
-to redirect all traffic,check:
+# Addtional steps to transparently redirect traffic
 
-https://github.com/wangyu-/tinyfecVPN/wiki/redirect-all-traffic-through-tinyfecVPN
-##### Note2:
-At client side, to redirect all traffic you can also use the `redirect-gateway` option of OpenVPN, but you need an extra step.
-
-You need to add a route exception for your remote server ip at client side. Otherwise OpenVPN may hijack UDPspeeder 's traffic.
-
-For example, depend on your network environment, the command may looks like:
+#### at server side
+run:
 ```
-ip route add 44.55.66.77 via 192.168.1.1       #change 44.55.66.77 to your openvpn server's ip, 192.168.1.1 to your gateway
+#enable ip forward:
+echo 1 >/proc/sys/net/ipv4/ip_forward
+
+#setup SNAT rule:
+iptables -t nat -A POSTROUTING -s 10.222.0.0/16 ! -d 10.222.0.0/16 -j MASQUERADE
 ```
-(run at client side)
+
+#### at client side
+
+add following line to the end of you OpenVPN config:
+
+```
+redirect-gateway def1
+route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip
+```
 
 ##### Other Info
 You can also use tinyfecVPN,a lightweight VPN with build-in FEC support:
