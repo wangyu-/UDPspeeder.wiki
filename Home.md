@@ -1,5 +1,7 @@
 Welcome to the UDPspeeder wiki!
 ## English
+[[Full Options]]
+
 [[Issue Guide]]
 
 [[How to choose a binary for your device]]
