@@ -115,7 +115,7 @@ route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your se
 #change 44.55.66.77 to your server ip, x.x.x.x to you gateway
 ip route add 44.55.66.77 via x.x.x.x   
 ```
-
+###### exapmle
 for example, run `ip route`, if the output is:
 ```
 default via 192.168.200.1 dev eth0  metric 202
@@ -133,7 +133,7 @@ ip route add 0.0.0.0/1 via x.x.x.x dev tun100
 ip route add 128.0.0.0/1 via x.x.x.x dev tun100
 
 ```
-
+###### exapmle:
 for example if you `ifconfig` output is:
 ```
 eth0      Link encap:Ethernet  HWaddr b8:27:eb:1f:05:85
