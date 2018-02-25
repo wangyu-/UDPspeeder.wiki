@@ -109,7 +109,7 @@ route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your se
 
 ## at client side(alternative way)
 
-1. add route exception by running:
+##### 1. add route exception by running:
 
 ```
 #change 44.55.66.77 to your server ip, x.x.x.x to you gateway
@@ -125,7 +125,7 @@ default via 192.168.200.1 dev eth0  metric 202
 
 then `x.x.x.x` should be `192.168.200.1`
 
-2. redirect default route by running:
+##### 2. redirect default route by running:
 
 ```
 #chang x.x.x.x to the P-to-P dest address
