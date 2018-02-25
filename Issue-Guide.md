@@ -1,4 +1,4 @@
-This Issue Guide applies to udp2raw/UDPspeeder/tinyFecVPN
+This Issue Guide applies to udp2raw/UDPspeeder/tinyfecVPN
 
 ## For connection issues
 #### Before posting a connection issue
@@ -8,8 +8,8 @@ This Issue Guide applies to udp2raw/UDPspeeder/tinyFecVPN
 
 #### Posting a connection issue
 Its suggested to provide the following information:
-1. Full parameters of udp2raw/UDPspeeder/tinyFecVPN
-2. Log of udp2raw/UDPspeeder/tinyFecVPN
+1. Full parameters of udp2raw/UDPspeeder/tinyfecVPN
+2. Log of udp2raw/UDPspeeder/tinyfecVPN
 3. Full output of `ip route` `ifconfig` `iptables-save` `netstat -nlp` `ip rule`
 
 ## For other issues
