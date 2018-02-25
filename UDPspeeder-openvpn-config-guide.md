@@ -4,12 +4,12 @@
 
 # UDPspeeder command
 
-#### run at server side
+## run at server side
 ```
 ./speederv2 -s -l0.0.0.0:8855 -r 127.0.0.1:7777 -f20:10
 ```
 
-#### run at client side
+## run at client side
 assume server ip is 45.66.77.88
 ```
 ./speederv2 -c -l0.0.0.0:3333 -r 45.66.77.88:8855 -f20:10
@@ -17,7 +17,7 @@ assume server ip is 45.66.77.88
 
 # openvpn config
 
-#### client side config
+## client side config
 ```
 client
 dev tun100
@@ -48,7 +48,7 @@ txqueuelen 4000     ##### suggested
 ```
 
 
-#### server side config
+## server side config
 ```
 local 0.0.0.0
 port 7777 
@@ -88,7 +88,7 @@ txqueuelen 4000     ##### suggested
 ```
 # Addtional steps to transparently redirect traffic
 
-#### at server side
+## at server side
 run:
 ```
 #enable ip forward:
@@ -98,7 +98,7 @@ echo 1 >/proc/sys/net/ipv4/ip_forward
 iptables -t nat -A POSTROUTING -s 10.222.0.0/16 ! -d 10.222.0.0/16 -j MASQUERADE
 ```
 
-#### at client side(easiest way)
+## at client side(easiest way)
 
 add following line to the end of you OpenVPN config:
 
@@ -107,7 +107,7 @@ redirect-gateway def1
 route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip
 ```
 
-#### at client side, another choice
+## at client side, another choice
 
 1. add route exception by running:
 
