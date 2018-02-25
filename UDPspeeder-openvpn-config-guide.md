@@ -107,7 +107,7 @@ redirect-gateway def1
 route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip
 ```
 
-## at client side, another choice
+## at client side(manually way)
 
 1. add route exception by running:
 
@@ -117,13 +117,12 @@ ip route add 44.55.66.77 via x.x.x.x   ## change 44.55.66.77 to your server ip, 
 
 for example, run `ip route`, if the output is:
 ```
-root@raspberrypi:/home/pi# ip route
 default via 192.168.200.1 dev eth0  metric 202
 192.168.100.0/24 dev wlan0  proto kernel  scope link  src 192.168.100.1
 192.168.200.0/24 dev eth0  proto kernel  scope link  src 192.168.200.205  metric 202
 ```
 
-then you gateway is `192.168.200.1`
+then x.x.x.x should be `192.168.200.1`
 
 2. add route exception by running:
 
