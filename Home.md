@@ -8,6 +8,8 @@ Welcome to the UDPspeeder wiki!
 
 [[UDPspeeder+openvpn config guide]]
 
+[[Suggested parameters]]
+
 ## 中文
 [Issue指南/Issue Guide](https://github.com/wangyu-/UDPspeeder/wiki/发Issue前请看)
 
