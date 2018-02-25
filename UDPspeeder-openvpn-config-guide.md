@@ -107,7 +107,7 @@ redirect-gateway def1
 route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip
 ```
 
-## at client side(harder way, but useful when the above method fails)
+## at client side(add route manually)
 
 1. add route exception by running:
 
