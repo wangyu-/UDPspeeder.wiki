@@ -98,7 +98,7 @@ echo 1 >/proc/sys/net/ipv4/ip_forward
 iptables -t nat -A POSTROUTING -s 10.222.0.0/16 ! -d 10.222.0.0/16 -j MASQUERADE
 ```
 
-## at client side(easiest way)
+## at client side(easier way)
 
 add following line to the end of you OpenVPN config:
 
@@ -107,7 +107,7 @@ redirect-gateway def1
 route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip
 ```
 
-## at client side(manually way)
+## at client side(harder way, but useful when the above method fails)
 
 1. add route exception by running:
 
