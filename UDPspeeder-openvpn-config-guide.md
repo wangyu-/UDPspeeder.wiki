@@ -112,7 +112,8 @@ route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your se
 1. add route exception by running:
 
 ```
-ip route add 44.55.66.77 via x.x.x.x   ## change 44.55.66.77 to your server ip, x.x.x.x to you gateway
+#change 44.55.66.77 to your server ip, x.x.x.x to you gateway
+ip route add 44.55.66.77 via x.x.x.x   
 ```
 
 for example, run `ip route`, if the output is:
@@ -122,13 +123,15 @@ default via 192.168.200.1 dev eth0  metric 202
 192.168.200.0/24 dev eth0  proto kernel  scope link  src 192.168.200.205  metric 202
 ```
 
-then x.x.x.x should be `192.168.200.1`
+then `x.x.x.x` should be `192.168.200.1`
 
 2. add route exception by running:
 
 ```
-ip route add 0.0.0.0/1 via x.x.x.x dev tun100   # chang x.x.x.x to the P-to-P dest address
+#chang x.x.x.x to the P-to-P dest address
+ip route add 0.0.0.0/1 via x.x.x.x dev tun100   
 ip route add 128.0.0.0/1 via x.x.x.x dev tun100
+
 ```
 
 for example if you `ifconfig` output is:
@@ -145,7 +148,7 @@ tun100    Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
           UP POINTOPOINT RUNNING NOARP MULTICAST  MTU:1500  Metric:1
 ```
 
-then x.x.x.x should be `10.222.2.5`
+then `x.x.x.x` should be `10.222.2.5`
 
 ##### Other Info
 You can also use tinyfecVPN,a lightweight VPN with UDPspeeder's function built-in:
