@@ -136,8 +136,10 @@ for example if you `ifconfig` output is:
 eth0      Link encap:Ethernet  HWaddr b8:27:eb:1f:05:85
           inet addr:192.168.200.205  Bcast:192.168.200.255  Mask:255.255.255.0
           inet6 addr: fe80::9a5d:1529:f914:79de/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
 
- tun100    Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
+
+tun100    Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
           inet addr:10.222.2.6  P-t-P:10.222.2.5  Mask:255.255.255.255
           inet6 addr: fe80::6742:d620:f5f:5a4c/64 Scope:Link
           UP POINTOPOINT RUNNING NOARP MULTICAST  MTU:1500  Metric:1
