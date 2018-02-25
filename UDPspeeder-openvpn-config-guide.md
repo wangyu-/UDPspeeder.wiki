@@ -108,6 +108,6 @@ route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your se
 ```
 
 ##### Other Info
-You can also use tinyfecVPN,a lightweight VPN with build-in FEC support:
+You can also use tinyfecVPN,a lightweight VPN with UDPspeeder's function built-in:
 
-https://github.com/wangyu-/tinyfecVPN
+https://github.com/wangyu-/tinyfecVPN/wiki/redirect-all-traffic-through-tinyfecVPN
