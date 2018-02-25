@@ -29,7 +29,7 @@
 
 https://github.com/wangyu-/udp2raw-tunnel
 
-#### OpenVPN的配置和重定向流量相关信息
+#### OpenVPN的配置文件和重定向流量相关信息
 
 可以参考这个文章，这里不再累述：
 
