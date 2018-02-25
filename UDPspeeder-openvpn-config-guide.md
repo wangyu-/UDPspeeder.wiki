@@ -125,7 +125,7 @@ default via 192.168.200.1 dev eth0  metric 202
 
 then `x.x.x.x` should be `192.168.200.1`
 
-2. add route exception by running:
+2. redirect default route by running:
 
 ```
 #chang x.x.x.x to the P-to-P dest address
