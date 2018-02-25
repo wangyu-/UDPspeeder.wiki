@@ -35,7 +35,8 @@ Welcome to the UDPspeeder wiki!
 
 [[win10系统UDPspeeder+OpenVPN的完整设置]]
 
-[[用树莓派做路由器，搭建透明代理，加速游戏主机的网络(简单版)]]
+[[用树莓派做路由器，搭建透明代理，加速游戏主机的网络(简化版)]]
+
 [[用树莓派做路由器，搭建透明代理，加速游戏主机的网络]]
 
 [UDPspeeder+VPN运行在虚拟机中，加速windows和局域网内其他主机的网络](https://github.com/wangyu-/tinyFecVPN/wiki/tinyFecVPN%E8%BF%90%E8%A1%8C%E5%9C%A8%E8%99%9A%E6%8B%9F%E6%9C%BA%E4%B8%AD%EF%BC%8C%E5%8A%A0%E9%80%9Fwindows%E5%92%8C%E5%B1%80%E5%9F%9F%E7%BD%91%E5%86%85%E5%85%B6%E4%BB%96%E4%B8%BB%E6%9C%BA%E7%9A%84%E7%BD%91%E7%BB%9C)
