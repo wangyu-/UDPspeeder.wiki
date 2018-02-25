@@ -100,7 +100,7 @@ iptables -t nat -A POSTROUTING -s 10.222.0.0/16 ! -d 10.222.0.0/16 -j MASQUERADE
 
 ## at client side(easier way)
 
-add following line to the end of you OpenVPN config:
+add following lines to the end of you OpenVPN config:
 
 ```
 redirect-gateway def1
