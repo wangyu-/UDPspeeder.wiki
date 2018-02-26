@@ -23,7 +23,7 @@ Sends 4 redundant packets for every 2 packets, with extra round-trip latency of 
 
 You can also change `-f2:4` to `-f2:2`，if you network quality is not too poor. 
 
-I strongly suggest you to not change the `2` in `-f2:x`, the reason will be explained later.
+Its strongly suggested to not change the `2` in `-f2:x`, the reason will be explained later.
 
 ## make compromise
 
