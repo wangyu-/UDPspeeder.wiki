@@ -65,4 +65,4 @@ Add `-i` option into them, then they become:
 ./speederv2 -c -l0.0.0.0:3333 -r44.55.66.77:4096 -k "passwd"  -f20:10 --timeout 8 -i 10
 ```
 
-Now burst packet-loss may be significantly reduced, at the cost of 10ms +10ms more round-trip latency.
+Now burst packet-loss may be significantly reduced, at the cost of at most 10ms +10ms additional round-trip latency (compared with original parameters).
