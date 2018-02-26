@@ -46,7 +46,7 @@ Sure, you can change `-f10:6` to something like `-f10:10`.
 
 Small `t` must be used with small `x` value, otherwise the overhead will be huge, and the bandwidth/cpu usage will become unpredictable.
 
-you can use different parameters for client and server.
+You can use different parameters for client and server.
 
 ## Other parameters
 
