@@ -34,7 +34,7 @@ make compromise between bandwidth usage and latency.
 ./speederv2 -c -l0.0.0.0:3333 -r44.55.66.77:4096 -k "passwd"  -f10:6 --timeout 3
 ```
 
-or change `-f10:6` to `-f10:10`.
+Sure, you can change `-f10:6` to something like `-f10:10`.
 
 ## meaning of parameter
 
