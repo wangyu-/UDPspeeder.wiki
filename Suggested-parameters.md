@@ -25,7 +25,7 @@ You can also change `-f2:4` to `-f2:2`，if you network quality is not too poor.
 
 Its strongly suggested to not change the `2` in `-f2:x`, the reason will be explained later.
 
-## compromise plan
+## Compromise plan
 
 make compromise between bandwidth usage and latency.
 
@@ -36,7 +36,7 @@ make compromise between bandwidth usage and latency.
 
 Sure, you can change `-f10:6` to something like `-f10:10`.
 
-## meaning of parameter
+## Meaning of parameters
 
 `-fx:y` send y redundant packets for every x packets.  (Its not suggest to use x=1, with x=1 you have to pay attention to mtu problem)
 
@@ -46,9 +46,9 @@ Small `t` must be used with small `x` value, otherwise the overhead will be huge
 
 you can use different parameters for client and server.
 
-## other parameters
+## Other parameters
 
-#### anti burst packet-loss
+#### Anti burst packet-loss
 
 you can use `-i` option to defend against burst packet loss. `-i 10`means enable interleaving FEC, and packets of each FEC group will be scattered into a inverval of 10ms.
 
