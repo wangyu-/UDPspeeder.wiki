@@ -68,3 +68,5 @@ Add `-i` option into them, then they become:
 ```
 
 Now burst packet-loss may be significantly reduced, at the cost of at most 10ms +10ms additional round-trip latency (compared with original parameters).
+
+Parameters of `-i` option can be different at client/server side. You can also use `-i` option at only one side.
