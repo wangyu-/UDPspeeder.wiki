@@ -1,0 +1,45 @@
+# 前置条件
+
+首先在路由器和VPS上配置好$$，并开启透明代理功能。测试TCP和UDP，保证透明代理对TCP和UDP都是生效的。
+
+假设你的vps ip是 44.55.66.77， $$监听在0.0.0.0:4433。
+
+# 配置过程
+
+### 1. 运行UDPspeeder
+
+在VPS端运行：
+
+```
+./speederv2 -s -l0.0.0.0:3333 -r127.0.0.1:4433 -k passwd -f2:4 —mode 0 —timeout 0 —report 10
+```
+
+在路由器端运行：
+```
+./speederv2 -c -l0.0.0.0:4433 -r 44.55.66.77:3333 -f2:4 -k "密码" —timeout 0 
+```
+
+这里的命令只能前台运行， 如果想要后台运行，可以用 nohup ... & ，或者tmux/screen。 也可以加入到rc.local里面随开机自动运行。
+
+### 2. 修改$$-redir设置
+
+```
+killall ss-redir
+ss-redir -c /tmp/ss-redir_1.json &
+ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
+```
+
+以上就是全部了。 经过以上的配置，ss-redir的UDP流量已经过UDPspeeder加速。 不过TCP流量仍然是直连的。如果需要加速TCP，可以另行配置KCPTUN/锐速/BBR等方案。
+
+# 取消UDPspeeder加速
+
+如果你想关闭UDPspeeder加速的功能。
+```
+killall ss-redir
+ss-redir -c /tmp/ss-redir_1.json &
+ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
+```
+
+# 参考ISSUE
+
+https://github.com/wangyu-/UDPspeeder/issues/31
