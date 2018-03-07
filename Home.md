@@ -47,7 +47,7 @@ Welcome to the UDPspeeder wiki!
 
 [[koolshare版梅林固件路由器应用实例]]
 
-[[Padavan固件路由器，通过透明代理，加速局域网内的UDP]]
+[[Padavan固件路由器简明教程]]
 
 #### 外部链接
 
