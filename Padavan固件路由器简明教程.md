@@ -30,7 +30,7 @@ killall ss-redir
 ss-redir -c /tmp/ss-redir_1.json  
 ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
 ```
-（同样以上的命令是前台运行的，如果需要后台运行，请自行做适当修改。）
+（同样，以上的命令是前台运行的，如果需要后台运行，请自行做适当修改。）
 
 以上就是全部了。 经过以上的配置，ss-redir的UDP流量已经过UDPspeeder加速。 不过TCP流量仍然是直连的，如果需要加速TCP，可以另行配置KCPTUN/锐速/BBR等方案。
 
