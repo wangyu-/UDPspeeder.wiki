@@ -51,6 +51,10 @@ ss-redir -c /tmp/ss-redir_1.json &
 ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 ```
 
+# 加入udp2raw
+
+如果你的运营商对UDP有限制，可以再加入udp2raw把流量伪装成tcp。 具体方法参考wiki上其他文章。
+
 # 参考ISSUE
 
 https://github.com/wangyu-/UDPspeeder/issues/31
