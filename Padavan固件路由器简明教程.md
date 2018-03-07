@@ -33,12 +33,14 @@ ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 
 # 取消UDPspeeder加速
 
-如果你想关闭UDPspeeder加速的功能。
+如果你想关闭UDPspeeder加速，执行以下命令：
 ```
 killall ss-redir
 ss-redir -c /tmp/ss-redir_1.json &
 ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 ```
+
+这样路由器就还原到没有UDPspeeder加速的状态了。
 
 # 参考ISSUE
 
