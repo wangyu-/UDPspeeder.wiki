@@ -56,9 +56,22 @@ ss-redir -c /tmp/ss-redir_1.json
 ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
 ```
 
-### 应对UDP QOS
+### udp2raw+UDPspeeder
 
-如果你的运营商对UDP有限制，可以再加入udp2raw把流量伪装成tcp。 具体方法参考wiki上其他文章。
+如果你的运营商对UDP有限制，可以再加入udp2raw把流量伪装成tcp。 只需要把前面的第一步换成：
+
+在VPS端运行：
+
+```
+./speederv2 -s -l0.0.0.0:3333 -r127.0.0.1:4433 -f2:4 -k "passwd" --timeout 1 --report 10     
+./udp2raw -s -l0.0.0.0:4444 -r127.0.0.1:3333 -a -k "passwd" --raw-mode faketcp
+```
+
+在路由器端运行：
+```
+./speederv2 -c -l0.0.0.0:4433 -r127.0.0.1:3333 -f2:4 -k "passwd" --timeout 1
+./udp2raw -c -l0.0.0.0:3333 -r44.55.66.77:4444 -a -k "passwd" --raw-mode faketcp 
+```
 
 ### 参考ISSUE
 
