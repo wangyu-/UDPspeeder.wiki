@@ -27,8 +27,8 @@
 
 ```
 killall ss-redir
-ss-redir -c /tmp/ss-redir_1.json &
-ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
+ss-redir -c /tmp/ss-redir_1.json 
+ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
 ```
 
 以上就是全部了。 经过以上的配置，ss-redir的UDP流量已经过UDPspeeder加速。 不过TCP流量仍然是直连的，如果需要加速TCP，可以另行配置KCPTUN/锐速/BBR等方案。
@@ -41,8 +41,8 @@ ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 如果你想关闭UDPspeeder加速，执行以下命令：
 ```
 killall ss-redir
-ss-redir -c /tmp/ss-redir_1.json &
-ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
+ss-redir -c /tmp/ss-redir_1.json 
+ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
 ```
 
 这样路由器就还原到没有UDPspeeder加速的状态了。 
@@ -51,8 +51,8 @@ ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 
 ```
 killall ss-redir
-ss-redir -c /tmp/ss-redir_1.json &
-ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
+ss-redir -c /tmp/ss-redir_1.json 
+ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
 ```
 
 ### 应对UDP QOS
