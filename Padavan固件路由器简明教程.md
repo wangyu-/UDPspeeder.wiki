@@ -32,7 +32,10 @@ ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 
 以上就是全部了。 经过以上的配置，ss-redir的UDP流量已经过UDPspeeder加速。 不过TCP流量仍然是直连的，如果需要加速TCP，可以另行配置KCPTUN/锐速/BBR等方案。
 
-# 在开启和关闭UDPspeeder加速间切换
+
+# 其他信息
+
+### 在开启和关闭UDPspeeder加速间切换
 
 如果你想关闭UDPspeeder加速，执行以下命令：
 ```
@@ -51,10 +54,10 @@ ss-redir -c /tmp/ss-redir_1.json &
 ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U &
 ```
 
-# 加入udp2raw
+### 应对UDP QOS
 
 如果你的运营商对UDP有限制，可以再加入udp2raw把流量伪装成tcp。 具体方法参考wiki上其他文章。
 
-# 参考ISSUE
+### 参考ISSUE
 
 https://github.com/wangyu-/UDPspeeder/issues/31
