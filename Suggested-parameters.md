@@ -32,8 +32,8 @@ Its strongly suggested to not change the `2` in `-f2:x`, the reason will be expl
 make compromise between bandwidth usage and latency.
 
 ```
-./speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd"  -f10:6 --timeout 3
-./speederv2 -c -l0.0.0.0:3333 -r44.55.66.77:4096 -k "passwd"  -f10:6 --timeout 3
+./speederv2 -s -l0.0.0.0:4096 -r127.0.0.1:7777   -k "passwd"  -f10:6 --timeout 4
+./speederv2 -c -l0.0.0.0:3333 -r44.55.66.77:4096 -k "passwd"  -f10:6 --timeout 4
 ```
 
 Sure, you can change `-f10:6` to something like `-f10:10`.
