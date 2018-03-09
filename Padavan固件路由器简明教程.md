@@ -20,8 +20,9 @@
 ```
 ./speederv2 -c -l0.0.0.0:4433 -r44.55.66.77:3333 -f2:4 -k "passwd" --timeout 1 
 ```
-
 （以上的命令是前台运行的， 如果想要后台运行，可以用 nohup ... & ，或者tmux/screen。 也可以加入到rc.local里面随开机自动运行。）
+
+（路由器端的UDPspeeder位于`/opt/bin/`目录）
 
 ### 2. 修改$$-redir设置,使流量经过UDPspeeder
 
