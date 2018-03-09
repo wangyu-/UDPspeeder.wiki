@@ -23,7 +23,7 @@
 
 （以上的命令是前台运行的， 如果想要后台运行，可以用 nohup ... & ，或者tmux/screen。 也可以加入到rc.local里面随开机自动运行。）
 
-### 2. 修改$$-redir设置
+### 2. 修改$$-redir设置,使流量经过UDPspeeder
 
 ```
 killall ss-redir
@@ -56,9 +56,9 @@ ss-redir -c /tmp/ss-redir_1.json
 ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
 ```
 
-### udp2raw+UDPspeeder
+### 配置udp2raw+UDPspeeder串联加速
 
-如果你的运营商对UDP有限制，可以再加入udp2raw把流量伪装成tcp。 只需要把前面的第一步换成：
+如果你的运营商对UDP有限制，可以再加入udp2raw把流量伪装成tcp。 只需要把前面的第一步(1. 运行UDPspeeder)换成：
 
 在VPS端运行：
 
