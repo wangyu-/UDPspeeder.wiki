@@ -76,3 +76,9 @@ ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U
 ### 参考ISSUE
 
 https://github.com/wangyu-/UDPspeeder/issues/31
+
+### 调整参数
+
+这个教程里的参数 `-f2:4 --timeout 1`是给游戏用的，如果你有其他需求，可以自行调整，参考教程：
+
+https://github.com/wangyu-/UDPspeeder/wiki/推荐设置
