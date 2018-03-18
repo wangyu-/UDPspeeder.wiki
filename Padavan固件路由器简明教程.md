@@ -44,7 +44,7 @@ ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U
 ```
 killall ss-redir
 ss-redir -c /tmp/ss-redir_1.json 
-ss-redir -s 127.0.0.1 -c /tmp/ss-redir_1.json -U 
+ss-redir -c /tmp/ss-redir_1.json -U 
 ```
 
 这样路由器就还原到没有UDPspeeder加速的状态了。 
