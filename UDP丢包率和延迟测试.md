@@ -10,7 +10,7 @@
 
 https://github.com/wangyu-/UDPping
 
-可以直接测出UDPspeeder/UDP2raw使用前和使用后的UDP丢包率+延迟。
+可以直接测出UDPspeeder/udp2raw使用前和使用后的UDP丢包率+延迟。
 
 ### 效果
 
