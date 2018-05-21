@@ -23,6 +23,8 @@ Welcome to the UDPspeeder wiki!
 
 [[丢包率计算]]
 
+[[UDP丢包率测试]]
+
 [[废弃的wiki内容]]
 
 #### 应用(原理)
