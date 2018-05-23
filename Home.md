@@ -21,11 +21,11 @@ Welcome to the UDPspeeder wiki!
 
 [[mode和mtu选项]]
 
-[[UDP丢包率和延迟测试]]
-
 [[FEC丢包率计算]]
 
 [[废弃的wiki内容]]
+
+[[UDP丢包率和延迟测试工具]]
 
 #### 应用(原理)
 
