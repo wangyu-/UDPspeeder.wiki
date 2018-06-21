@@ -23,7 +23,9 @@ ln -s /usr/local/bin/g++49 /usr/local/g++
 ```
 ### for windows
 
-install `cygwin + gcc` or `msys2+mingw-w32/mingw-w64`
+install `cygwin + gcc` or `msys2+mingw-w32/mingw-w64` .
+
+It cant be done in a single command, so you have to use google for help.
 
 # clone the code
 ```
