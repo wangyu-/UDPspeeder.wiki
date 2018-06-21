@@ -1,4 +1,4 @@
-# Native build
+# Native build (non-cross build)
 ### install build tools
 
 ##### for linux (debian)
