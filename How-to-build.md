@@ -1,27 +1,28 @@
-# install build tools
+# Native build
+### install build tools
 
-### for linux (debian)
+##### for linux (debian)
 ```
 sudo apt-get install build-essential
 ```
 
-### for linux (centos)
+##### for linux (centos)
 ```
 sudo yum groupinstall 'Development Tools'
 ```
 
-### for mac
+##### for mac
 ```
 brew install gcc
 ```
 
-### for bsd
+##### for bsd
 
 ```
 pkg install lang/gcc49
 ln -s /usr/local/bin/g++49 /usr/local/g++
 ```
-### for windows
+##### for windows
 
 install `cygwin + gcc` or `msys2+mingw-w32/mingw-w64` .
 
@@ -32,24 +33,24 @@ It cant be done in a single command, so you have to use google for help.
 git clone https://github.com/wangyu-/UDPspeeder.git
 cd UDPspeeder
 ```
-# build (native)
-### for linux
+### build
+##### for linux
 ```
 make
 ```
-### for mac
+##### for mac
 ```
 make mac
 ```
-### for freebsd
+##### for freebsd
 ```
 make freebsd
 ```
-### for windows (cygwin)
+##### for windows (cygwin)
 ```
 make cygwin
 ```
-### for windows (mingw + msys2)
+##### for windows (mingw + msys2)
 ```
 make mingw
 ```
