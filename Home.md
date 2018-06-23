@@ -27,8 +27,6 @@ Welcome to the UDPspeeder wiki!
 
 [[废弃的wiki内容]]
 
-[[UDP丢包率和延迟测试工具]]
-
 #### 应用(原理)
 
 [[UDPspeeder + OpenVPN加速任何流量，也适用于其他VPN]]
