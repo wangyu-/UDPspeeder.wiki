@@ -58,6 +58,6 @@ Welcome to the UDPspeeder wiki!
 
 #### 外部链接
 
-[UDPSpeeder等配合SSTap进行网游加速](https://burgertown.site/2017/12/25/Speeder/) ([备用链接])(https://web.archive.org/web/20180317112340/https://burgertown.site/2017/12/25/Speeder/)
+[UDPSpeeder等配合SSTap进行网游加速](https://burgertown.site/2017/12/25/Speeder/) ([备用链接](https://web.archive.org/web/20180317112340/https://burgertown.site/2017/12/25/Speeder/))
 
 [自建网游加速器&愉快吃鸡](https://zhuanlan.zhihu.com/p/33268678)
