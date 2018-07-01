@@ -18,6 +18,8 @@ run at client side:
 
 这就是全部的命令了。Issue里有很多人困惑于怎么把tcp和udp流量"分开"；实际上tcp 443和udp 443是独立的2个端口，根本就不存在“分开”的问题。
 
+#### 其他衍生方法
+
 如果只需要加速UDP，不需要加速TCP，可以把kcptun换成其他的任意端口转发方式，比如ncat/socat/ssh tunnel/iptables/[tinyPortMapper](https://github.com/wangyu-/tinyPortMapper/releases)。
 
 如果你没有kcptun只有BBR/锐速的话，也可以把kcptun换成ncat/socat/ssh tunnel/iptables/[tinyPortMapper](https://github.com/wangyu-/tinyPortMapper/releases)。这样，TCP流量由锐速/BBR加速，UDP由UDPspeeder加速。
