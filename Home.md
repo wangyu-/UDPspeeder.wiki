@@ -40,7 +40,7 @@ Welcome to the UDPspeeder wiki!
 
 #### 应用实例（具体配置）
 
-[udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量)
+[udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量) (非虚拟机)
 
 [[win10系统UDPspeeder+OpenVPN的完整设置]] (虚拟机)
 
