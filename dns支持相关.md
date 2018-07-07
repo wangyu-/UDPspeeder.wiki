@@ -6,7 +6,7 @@
 $ dig +short g.cn
 172.217.161.35
 ```
-或
+或:
 ```
 root@debian9:~/Desktop/UDPspeeder# nslookup g.cn|grep Add |awk '!/#/{printf$2"\n"}'
 203.208.41.47
@@ -15,7 +15,11 @@ root@debian9:~/Desktop/UDPspeeder# nslookup g.cn|grep Add |awk '!/#/{printf$2"\n
 203.208.41.63
 ```
 
+### dig命令安装(debian为例)
 
+```
+apt-get install dnsutils
+```
 
 ### 其他
 
