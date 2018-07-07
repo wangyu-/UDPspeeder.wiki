@@ -31,6 +31,8 @@ Welcome to the UDPspeeder wiki!
 [[废弃的wiki内容]]
 
 [[ipv6支持相关]]
+
+[[dns支持相关]]
 #### 应用(原理)
 
 [[UDPspeeder + OpenVPN加速任何流量，也适用于其他VPN]]
