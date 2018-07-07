@@ -2,6 +2,6 @@
 
 希望在本地有ipv6的朋友帮忙测试一下tinyPortMapper在windows和mac上的ipv6是否能正常工作(在issue里提供反馈)。如果没问题，我会尽快把ipv6支持的代码加到udp2raw和UDPspeeder上。
 
-#### UDPspeeder透过ipv6连接
+#### UDPspeeder透过ipv6连接的暂时解决方法
 
 虽然UDPspeeder本身还不支持ipv6，你可以用tinyPortMapper建立一个4in6/6in4映射，来达到透过Ipv6连接的目的。udp2raw无法用此方法。
