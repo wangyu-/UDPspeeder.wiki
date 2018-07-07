@@ -1,3 +1,3 @@
-[tinyPortMapper](https://github.com/wangyu-/tinyPortMapper) 已经支持 ipv6 了，udp2raw 和 UDPspeeder 也打算支持。目前的一个困难是，我本地没有 ipv6 环境，只有 2 台有 ipv6 的 vps，所以目前我只测试过了 linux 上的 ipv6 没问题。
+[tinyPortMapper](https://github.com/wangyu-/tinyPortMapper) 已经支持ipv6了，udp2raw和UDPspeeder也打算支持。目前的一个困难是，我本地没有ipv6环境，只有2台有ipv6的vps，所以目前我只测试过了linux上的ipv6没问题。
 
-希望在本地有 ipv6 的朋友帮忙测试一下 tinyPortMapper 在 windows 和 mac 上的 ipv6 是否能正常工作。如果没问题，我会把 ipv6 支持的代码加到 udp2raw 和 UDPspeeder 上。
+希望在本地有ipv6的朋友帮忙测试一下tinyPortMapper在windows和mac上的ipv6是否能正常工作(在issue里提供反馈)。如果没问题，我会尽快把ipv6支持的代码加到udp2raw和UDPspeeder上。
