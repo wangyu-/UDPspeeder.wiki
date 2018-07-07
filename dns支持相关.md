@@ -15,7 +15,7 @@ root@debian9:~/Desktop/UDPspeeder# nslookup g.cn|grep Add |awk '!/#/{printf$2"\n
 203.208.41.63
 ```
 
-### dig命令安装(debian为例)
+###### dig命令安装(debian为例)
 
 ```
 apt-get install dnsutils
@@ -23,4 +23,4 @@ apt-get install dnsutils
 
 ### 其他
 
-udp2raw中提供了初步的域名解析支持，如果要开启此功能需要自己编译，参考[这个PR](https://github.com/wangyu-/udp2raw-tunnel/pull/66)，UDPspeeder中没有类似功能。
+udp2raw可以编译出带dns解析支持的binary，需要自己编译，参考[这个PR](https://github.com/wangyu-/udp2raw-tunnel/pull/66)，UDPspeeder没有类似功能。
