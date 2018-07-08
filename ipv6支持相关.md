@@ -3,9 +3,9 @@
 希望在本地有ipv6的朋友帮忙测试一下tinyPortMapper在windows和mac上的ipv6是否能正常工作(在issue里提供反馈)。如果没问题，我会尽快把ipv6支持的代码加到udp2raw和UDPspeeder上。
 ###### 反馈模板
 ```
-自己的操作系统，网络情况：
+操作系统：
 
-windows/mac，电信/联通/移动，通过路由器拨号/直插网线拨号
+windows/mac、版本。
 
 测试方法和结果：
 
