@@ -74,7 +74,7 @@ Parameters of `-i` option can be different at client/server side. You can also u
 #### Fine-grained fec parameters
 You may ask "I told UDPspeeder to send 10 redundant packets for every 20 packets, but what happens if I only got 8 packets before timeout? "
 
-In `--mode 1` UDPspeeder will just send 10 redundant packets for those 8 packets (similiar to parameter "-f8:10"), in `--mode 0` UDPspeeder may try to merge and cut those 8 packets into 20 if the process doesnt cause much overhead,by default.
+By default, in `--mode 1` UDPspeeder will just send 10 redundant packets for those 8 packets (similiar to parameter "-f8:10"), in `--mode 0` UDPspeeder may try to merge and cut those 8 packets into 20 if the process doesnt cause much overhead.
 
 Maybe `8:10` sounds overkilled, you can tune the behavior with well-grained fec parameters, such as:
 
