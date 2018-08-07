@@ -1,0 +1,37 @@
+# ipv6
+ipv6 has been supported in the latest pre-relase.
+
+examples:
+```
+# ipv6 address
+./speederv2 -s -l[fd48::1]:30001 -r[aa:bb:cc:dd::eeff]:30002
+
+# ipv4 mapped ipv6 address
+./speederv2 -s -l[::ffff:127.0.0.1]:30001 -r[::ffff:127.0.0.1]:30002
+
+#ipv4 address
+./speederv2 -s -l127.0.0.1:30001 -r44.55.66.77:30002
+```
+
+# domain
+there is no domain support, plz resolve domain by yourself,use:
+
+```
+[root@45.66.77.88:~]
+$ dig +short g.cn
+172.217.161.35
+```
+
+or:
+```
+root@debian9:~/Desktop/UDPspeeder# nslookup g.cn|grep Add |awk '!/#/{printf$2"\n"}'
+203.208.41.47
+203.208.41.55
+203.208.41.56
+203.208.41.63
+```
+
+###### install dig (debian)
+```
+apt-get install dnsutils
+```
