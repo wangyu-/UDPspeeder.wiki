@@ -13,6 +13,8 @@ Welcome to the UDPspeeder wiki!
 
 [[Suggested parameters]]
 
+[[ipv6 and domain]]
+
 [[How to build]]
 
 ## 中文
@@ -29,8 +31,6 @@ Welcome to the UDPspeeder wiki!
 [[FEC丢包率计算]]
 
 [[废弃的wiki内容]]
-
-[[ipv6 and domain]]
 #### 应用(原理)
 
 [[UDPspeeder + OpenVPN加速任何流量，也适用于其他VPN]]
