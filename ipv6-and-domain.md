@@ -13,7 +13,7 @@ examples:
 ./speederv2 -s -l127.0.0.1:30001 -r44.55.66.77:30002
 ```
 ###### udp2raw
-similiar for udp2raw, except addresses such as `[::ffff:127.0.0.1]` wont work on raw side.
+ipv6 for udp2raw is similiar, except addresses such as `[::ffff:127.0.0.1]` wont work on raw side.
 
 # domain
 there is no domain support, plz resolve domain by yourself,use:
