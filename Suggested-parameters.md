@@ -44,7 +44,7 @@ Sure, you can change `-f10:6` to something like `-f10:10`.
 
 `--timeout t` means the max latency allowed(for one direction)
 
-Small `t` must be used with small `x` value, otherwise the overhead will be huge, and the bandwidth/cpu usage will become unpredictable.
+Small `t` must be used with small `x` value, otherwise the overhead will be huge, and the bandwidth/cpu usage will become unpredictable. But this problem doesnt exist anymore if you used the `Fine-grained fec parameters`(will be mentioned later) feature correctly.
 
 You can use different parameters for client and server.
 
