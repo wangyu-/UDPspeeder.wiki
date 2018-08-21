@@ -51,11 +51,13 @@ Welcome to the UDPspeeder wiki!
 
 [UDPspeeder+VPN运行在linux上，透明加速linux本机的网络](https://github.com/wangyu-/tinyfecVPN/wiki/tinyfecVPN运行在linux上，透明加速linux本机的网络)
 
+###### koolshare梅林和Padavan固件路由
+
 [[koolshare版梅林固件路由器应用实例]]
 
 [[Padavan固件路由器简明教程]]
 
-###### 一些虚拟机相关的用法
+###### 虚拟机相关
 
 [[win10系统UDPspeeder+OpenVPN的完整设置]] (虚拟机)
 
