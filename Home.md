@@ -41,13 +41,13 @@ Welcome to the UDPspeeder wiki!
 
 #### 应用实例（具体配置）
 
-[udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量) (非虚拟机)
+[udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量) (windows,非虚拟机)
 
 [[用树莓派做路由器，搭建透明代理，加速游戏主机的网络]]
 
 [用openwrt路由器搭建透明代理，加速局域网内所有设备](https://github.com/wangyu-/tinyfecVPN/wiki/%E7%94%A8openwrt%E8%B7%AF%E7%94%B1%E5%99%A8%E6%90%AD%E5%BB%BA%E9%80%8F%E6%98%8E%E4%BB%A3%E7%90%86%EF%BC%8C%E5%8A%A0%E9%80%9F%E5%B1%80%E5%9F%9F%E7%BD%91%E5%86%85%E6%89%80%E6%9C%89%E8%AE%BE%E5%A4%87)
 
-[[UDPspeeder和udp2raw串联加速OpenVPN]]
+[[UDPspeeder和udp2raw串联加速OpenVPN]] (linux)
 
 [UDPspeeder+VPN运行在linux上，透明加速linux本机的网络](https://github.com/wangyu-/tinyfecVPN/wiki/tinyfecVPN运行在linux上，透明加速linux本机的网络)
 
