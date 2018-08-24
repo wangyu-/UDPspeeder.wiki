@@ -35,7 +35,9 @@ verb 3
 mute 20
 
 
-comp-lzo no
+comp-lzo no   #this option is deprecated in since openvpn2.4. For 2.4 and above, use "compress" instead
+#compress
+
 cipher none #不和server设成一样会报warrning
 auth none
 
