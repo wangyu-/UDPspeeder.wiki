@@ -69,8 +69,9 @@ client-to-client #client 间可见
 duplicate-cn #允许同一个证书建立多个连接
 keepalive 10 60 #每10秒一ping 连续60秒没消息就认为连接失败
 
-#comp-lzo #启用压缩 ，客户端也需要开启
-comp-lzo no
+comp-lzo no   #this option is deprecated in since openvpn2.4. For 2.4 and above, use "compress" instead
+#compress
+
 cipher none #传输数据不加密，但不关闭验证
 auth none
 max-clients 50
