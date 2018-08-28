@@ -73,7 +73,7 @@ Parameters of `-i` option can be different at client/server side. You can also u
 
 #### Fine-grained fec parameters
 
-You can specify multiple parameters for `-f` option, for example: `-f1:3,2:4,20:10`. 
+There is also an advanced form for `-f` option, you can specify multiple parameters for `-f`, for example: `-f1:3,2:4,20:10`. 
 
 When used correctly it can effectively reduce the overhead of bandwidth cost. Suggested to read for experienced users.
 
