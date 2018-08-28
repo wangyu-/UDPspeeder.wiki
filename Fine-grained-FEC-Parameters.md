@@ -1,5 +1,8 @@
-#### Fine-grained FEC Parameters
 (supported since 20180806.0)
+
+(this is an advanced topic, its suggested to read other articles in the wiki first)
+
+#### Fine-grained FEC Parameters
 
 The normal form of `-f` parameter is `-fx:y` and it means send redundant packets for every x packets. For example `-f20:10`.
 
