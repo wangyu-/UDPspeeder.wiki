@@ -21,3 +21,7 @@ Maybe `8:10` sounds overkilled, you can tune the behavior with fine-grained fec 
 But thats ridiculously long, actually, you can just use `-f1:3,2:4,8:6,20:10` instead, and let UDPspeeder choose the intermediate vaule (by a linear way). In this example, `-f1:3,2:4,8:6,20:10` is equivalent to the longer version above.
 
 `-f1:3,2:4,8:6,20:10` means send 10 redundant packets for 20 original packets if enough packets have been collected, send 6 redundant packets for 8 original packets if only 8 packets have been collected,  send 4 for 2 if only 2, send 3 for 1 if only 1, and let UDPspeeder infer the other intermediate vaules. 
+
+###### why 10 for 20, but we need 6 for 8; why not just 4 for 8
+
+Its a game of possiblity, whether FEC can be successfuly recovered, depends on if you can receive x packets from the x+y packets.  Usually if the packet-loss is not super huge, `20:10` is much stable/better than `8:4`, to get similiar effect for smaller x you need to increase the `y` in `x:y` a bit, thats why we use `8:6`.
