@@ -1,0 +1,17 @@
+#### Fine-grained FEC Parameters
+(supported since 20180806.0)
+The normal form of `-f` parameter is `-fx:y` and it means send redundant packets for every x packets. For example `-f20:10`.
+
+There is also a `--timeout` parameter to tell UDPspeeder the max latency introduced. If timeouts, FEC will be done immediately even if enough packets have been collected.
+
+You may ask "I told UDPspeeder to send 10 redundant packets for every 20 packets, but what happens if I only got 8 packets before timeout? "
+
+By default, in `--mode 1` UDPspeeder will just send 10 redundant packets for those 8 packets (similiar to parameter "-f8:10"), in `--mode 0` UDPspeeder may try to merge and cut those 8 packets into 20 if the process doesnt cause much overhead.
+
+Maybe `8:10` sounds overkilled, you can tune the behavior with fine-grained fec parameters, such as:
+```
+-f 1:3,2:4,3:5,4:5,5:5,6:6,7:6,8:6,9:7,10:7,11:7,12:8,13:8,14:8,15:9,16:9,17:9,18:10,19:10,20:10 
+```
+But thats ridiculously long, actually, you can just use `-f1:3,2:4,20:10` instead, and let UDPspeeder choose the intermediate vaule (by a linear way). In this example, `-f1:3,2:4,20:10` is equivalent to the longer version above.
+
+By using `-f1:3,2:4,20:10`, if UDPspeeder only got 8 packets before timeout, it will send 6 redundant packets for those 8 packets.
