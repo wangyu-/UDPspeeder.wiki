@@ -17,6 +17,7 @@ Welcome to the UDPspeeder wiki!
 
 [[How to build]]
 
+[[Fine-grained FEC Parameters]]
 ## 中文
 [Issue指南/Issue Guide](https://github.com/wangyu-/UDPspeeder/wiki/发Issue前请看)
 
