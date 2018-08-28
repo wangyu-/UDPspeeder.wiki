@@ -75,6 +75,6 @@ Parameters of `-i` option can be different at client/server side. You can also u
 
 You can specify multiple parameters for `-f` option, for example: `-f1:3,2:4,20:10`. 
 
-When used correctly it can effectively reduce the overhead of bandwidth cost. Suggest to read for experienced users.
+When used correctly it can effectively reduce the overhead of bandwidth cost. Suggested to read for experienced users.
 
 https://github.com/wangyu-/UDPspeeder/wiki/Fine-grained-FEC-Parameters
