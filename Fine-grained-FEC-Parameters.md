@@ -2,6 +2,8 @@
 
 (this is an advanced topic, its suggested to read other articles in the wiki first)
 
+There is an advanced form of `-f` parameter , named `Fine-grained FEC Parameters`## , for example: `-f1:3,2:4,8:6,20:10`, we will talk about it in this article.
+
 #### Fine-grained FEC Parameters
 
 The normal form of `-f` parameter is `-fx:y` and it means send y redundant packets for every x packets. For example `-f20:10`.
