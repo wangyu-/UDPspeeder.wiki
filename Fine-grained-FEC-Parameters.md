@@ -4,7 +4,7 @@
 
 #### Fine-grained FEC Parameters
 
-The normal form of `-f` parameter is `-fx:y` and it means send redundant packets for every x packets. For example `-f20:10`.
+The normal form of `-f` parameter is `-fx:y` and it means send y redundant packets for every x packets. For example `-f20:10`.
 
 There is also a `--timeout` parameter to tell UDPspeeder the max latency introduced. If timeouts, FEC will be done immediately even if enough packets have been collected.
 
