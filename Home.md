@@ -45,7 +45,7 @@ Welcome to the UDPspeeder wiki!
 
 [UDPspeeder+VPN运行在linux上，透明加速linux本机的网络](https://github.com/wangyu-/tinyfecVPN/wiki/tinyfecVPN运行在linux上，透明加速linux本机的网络)
 
-###### windows
+###### Windows
 
 [udp2raw+UDPspeeder+OpenVPN原生运行在windows macOS上加速全流量](https://github.com/wangyu-/udp2raw-multiplatform/wiki/udp2raw-UDPspeeder-OpenVPN原生运行在windows-macOS上加速全流量) (windows/mac,非虚拟机)
 
