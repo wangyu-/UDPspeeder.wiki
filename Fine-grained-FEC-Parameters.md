@@ -19,7 +19,7 @@ Maybe `8:10` sounds overkilled, you can tune the behavior with fine-grained fec 
 -f1:3,2:4,3:5,4:5,5:5,6:6,7:6,8:6,9:7,10:7,11:7,12:8,13:8,14:8,15:9,16:9,17:9,18:10,19:10,20:10 
 ```
 
-Which means send 10 redundant packets for 20 original packets if enough packets have been collected, send 10 redundant packets for 19 original packets if only 19 packets have been collected, send 10 for 18 if only 18, send 9 for 17 if only 17,...,8 for 14 if only 14,...,3 for 1 if only 1.
+Which means send 10 redundant packets for 20 original packets if enough packets have been collected, send 10 redundant packets for 19 original packets if only 19 packets have been collected, send 10 for 18 if only 18, send 9 for 17 if only 17,...,8 for 14 if only 14,...,4 for 2 if only2,3 for 1 if only 1.
 
 But thats ridiculously long, actually, you can just use `-f1:3,2:4,8:6,20:10` instead, and let UDPspeeder choose the intermediate vaule (by a linear way). In this example, `-f1:3,2:4,8:6,20:10` is equivalent to the longer version above.
 
