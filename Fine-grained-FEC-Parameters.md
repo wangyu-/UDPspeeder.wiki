@@ -4,7 +4,7 @@
 
 There is an advanced form of `-f` parameter , named `Fine-grained FEC Parameter` , for example: `-f1:3,2:4,8:6,20:10`, we will talk about it in this article.
 
-#### Fine-grained FEC Parameters
+## Fine-grained FEC Parameters
 
 The normal form of `-f` parameter is `-fx:y` and it means send y redundant packets for every x packets. For example `-f20:10`.
 
@@ -22,6 +22,9 @@ But thats ridiculously long, actually, you can just use `-f1:3,2:4,8:6,20:10` in
 
 `-f1:3,2:4,8:6,20:10` means send 10 redundant packets for 20 original packets if enough packets have been collected, send 6 redundant packets for 8 original packets if only 8 packets have been collected,  send 4 for 2 if only 2, send 3 for 1 if only 1, and let UDPspeeder infer the other intermediate vaules. 
 
-###### since its 10 for 20, why 6 for 8; why not just 4 for 8
+##### Q: since its 10 for 20, why 6 for 8; why not just 4 for 8
 
-Its a game of possibility, whether FEC can be successfuly recovered, depends on if you can receive `x` packets from the `x+y` packets.  Usually if the packet-loss is not super huge, `20:10` is much stable/better than `8:4`, to get similiar effect for smaller `x` you need to increase the `y` in `x:y` a bit, thats why we use `8:6` in the example.
+A: Its a game of possibility, whether FEC can be successfuly recovered, depends on if you can receive `x` packets from the `x+y` packets.  Usually if the packet-loss is not super huge, `20:10` is much stable/better than `8:4`, to get similiar effect for smaller `x` you need to increase the `y` in `x:y` a bit, thats why we use `8:6` in the example.
+
+### Examples
+`-f1:4,2:5,10:14,20:20,100:82` is a parameter which is able to reduce 40% packet-loss to about 1%, which costs about 2 times bandwith usually. If the traffic is very heavy, the bandwitdth cost can be 1.8 times at best. If the traffic is very light, for example, there is only 10 bytes per second, the bandwitdth cost will be about 5 times (the worst case), but 5 times is only 50 bytes per second, so its still acceptable.
