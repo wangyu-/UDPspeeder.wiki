@@ -12,7 +12,7 @@ There is also a `--timeout` parameter to tell UDPspeeder the max latency introdu
 
 You may ask "I told UDPspeeder to send 10 redundant packets for every 20 packets, but what happens if I only got 8 packets before timeout? "
 
-By default: In `--mode 1` UDPspeeder will just send 10 redundant packets for those 8 packets(`8:10`). In `--mode 0` UDPspeeder may try to merge and cut those 8 packets into 20 then send 10 redundant packets(`20:10`); but that doesnt always work since there is overhead introduced by IP+UDP headers, those 8 packets may also be merge and cut into 19 or 18..or still 8 or even smaller depends on the overhead, so you may still run into a situation of `8:10`.
+By default: In `--mode 1` UDPspeeder will just send 10 redundant packets for those 8 packets(just as `-f8:10`). In `--mode 0` UDPspeeder may try to merge and cut those 8 packets into 20 then send 10 redundant packets(`20:10`); but that doesnt always work since there is overhead introduced by IP+UDP headers, those 8 packets may also be merge and cut into 19 or 18..or still 8 or even smaller depends on the overhead, so you may still run into a situation of `8:10`.
 
 Maybe `8:10` sounds overkilled, you can tune the behavior with fine-grained fec parameters, such as:
 ```
