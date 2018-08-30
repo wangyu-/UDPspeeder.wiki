@@ -27,7 +27,8 @@ But thats ridiculously long, actually, you can just use `-f1:3,2:4,8:6,20:10` in
 
 ##### Q: in the above example, since its 10 for 20, why 6 for 8, why not just 4 for 8
 
-A: Its a game of possibility, whether FEC can be successfuly recovered, depends on if you can receive `x` packets from the `x+y` packets.  Usually if the packet-loss is not super huge, `20:10` is much stable/better than `8:4`, to get similiar effect for smaller `x` you need to increase the `y` in `x:y` a bit, thats why we use `8:6` in the example.
+A: Its a game of possibility, whether FEC can be successfuly recovered, depends on if you can receive `x` packets from the `x+y` packets(there is an [article](https://github.com/wangyu-/UDPspeeder/wiki/FEC%E4%B8%A2%E5%8C%85%E7%8E%87%E8%AE%A1%E7%AE%97) of calculating the after-fec-packet-loss). Usually if the packet-loss is not super huge, `20:10` is much stable/better than `8:4`, to get similiar effect for smaller `x` you need to increase the `y` in `x:y` a bit, thats why we use `8:6` in the example. 
+
 
 ### Other examples
 `-f1:4,2:5,10:14,20:20,100:82` is a parameter which is able to reduce 40% packet-loss to about 1~2% (and reduce 20% almost to zero), which costs about 2 times bandwith typically. If the traffic is very heavy, the bandwitdth cost can be 1.8 times at best. If the traffic is very light, for example, there is only one packet per second and the packet is really short, the bandwitdth cost will be about 5 times (the worst case), but 5 times is only 5 packets per second, so its still acceptable.
