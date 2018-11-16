@@ -8,7 +8,7 @@ For watching video, downloading and web browsing. It sends 10 redundant packets 
 ```
 `-f20:10` and `--timeout 8` is the default value，you dont need to write them out explicitly.
 
-If you network is very lossy，you may change `-f20:10` to `-f20:10`.
+If you network is very lossy，you may change `-f20:10` to `-f20:20`.
 
 If you want to save cpu usage, you may change `-f20:10` to `-f10:5`.
 
