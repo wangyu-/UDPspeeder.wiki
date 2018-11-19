@@ -4,7 +4,9 @@ ipv6 has been supported in the latest pre-relase.
 examples:
 ```
 # ipv6 address
-./speederv2 -s -l[fd48::1]:30001 -r[aa:bb:cc:dd::eeff]:30002
+./speederv2 -s -l[fd48::1]:30001 -r[aa:bb:cc:dd::eeff]:30002    #listen on one ipv6 address
+./speederv2 -s -l[::]:30001 -r[aa:bb:cc:dd::eeff]:30002         #listen on all ipv6 address
+
 
 # ipv4 mapped ipv6 address
 ./speederv2 -s -l[::ffff:127.0.0.1]:30001 -r[::ffff:127.0.0.1]:30002
@@ -12,6 +14,8 @@ examples:
 #ipv4 address
 ./speederv2 -s -l127.0.0.1:30001 -r44.55.66.77:30002
 ```
+
+(ipv6 address must be surrounded with `[]`, ipv4 address must NOT be surrounded with `[]`)
 ###### udp2raw
 ipv6 for udp2raw is similiar, except addresses such as `[::ffff:127.0.0.1]` wont work on raw side.
 
