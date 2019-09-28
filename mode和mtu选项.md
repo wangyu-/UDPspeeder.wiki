@@ -25,3 +25,6 @@
 
 `--mode 1`曾经是UDPspeeder的默认模式，现在默认模式已经改成`--mode 0`。
 
+## see also
+
+https://github.com/wangyu-/UDPspeeder/issues/206
