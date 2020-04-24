@@ -24,4 +24,4 @@ run at client side:
 
 如果你没有kcptun只有BBR/锐速的话，也可以把kcptun换成ncat/socat/ssh tunnel/iptables/[tinyPortMapper](https://github.com/wangyu-/tinyPortMapper/releases)。这样，TCP流量由锐速/BBR加速，UDP由UDPspeeder加速。
 
-另外，即使你不想使用'$$'的TCP功能，你也必须把'$$'的TCP端口转发过来，否则很多同时用到TCP和UDP的程序不能正常工作。($$-redir方式不受此限制)
+另外，即使你不想使用`$$`的TCP功能，你也必须把`$$`的TCP端口转发过来，否则很多同时用到TCP和UDP的程序不能正常工作。($$-redir方式不受此限制)
