@@ -1,6 +1,6 @@
 Welcome to the UDPspeeder wiki!
 
-#### NEWS (2018/06/20): UDPspeeder [windows/mac版](https://github.com/wangyu-/UDPspeeder/releases)已发布。 UDPspeeder [windows/mac version](https://github.com/wangyu-/UDPspeeder/releases) has been released.
+#### NEWS (2018/06/20): UDPspeeder [windows/mac version](https://github.com/wangyu-/UDPspeeder/releases) has been released.
 
 ## English
 [[Issue Guide]]
