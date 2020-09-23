@@ -16,8 +16,12 @@ examples:
 ```
 
 (ipv6 address must be surrounded with `[]`, ipv4 address must NOT be surrounded with `[]`)
-###### udp2raw
-ipv6 for udp2raw is similiar, except addresses such as `[::ffff:127.0.0.1]` wont work on raw side.
+##### for udp2raw
+ipv6 for udp2raw is similiar, except:
+
+addresses such as `[::ffff:127.0.0.1]` wont work on raw side.
+
+if you want to use both ipv4 and ipv6 for udp2raw, you have to run two udp2raw server listening on different ports.
 
 # domain
 there is no domain support, plz resolve domain by yourself,use:
