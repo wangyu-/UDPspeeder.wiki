@@ -19,7 +19,7 @@ Welcome to the UDPspeeder wiki!
 
 [[Fine-grained FEC Parameters]]
 
-[[About `--mode`]]
+[[About --mode]]
 
 ## 中文
 
