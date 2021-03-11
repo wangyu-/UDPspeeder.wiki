@@ -106,7 +106,8 @@ add following lines to the end of you OpenVPN config:
 
 ```
 redirect-gateway def1
-route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip
+route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your server ip 
+#the line above adds a route exception for your UDPspeeder server, very important
 ```
 
 ## at client side(alternative way)
@@ -115,8 +116,9 @@ route 44.55.66.77 255.255.255.255 net_gateway    # change 44.55.66.77 to your se
 
 ```
 #change 44.55.66.77 to your server ip, x.x.x.x to you gateway
-ip route add 44.55.66.77 via x.x.x.x   
+ip route add 44.55.66.77 via x.x.x.x
 ```
+this step adds a route exception for your UDPspeeder server, very important, otherwise your UDPspeeder traffic will be hijacked by openvpn, then there will be a traffic loop
 ###### exapmle
 for example, run `ip route`, if the output is:
 ```
