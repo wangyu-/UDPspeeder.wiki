@@ -40,8 +40,8 @@ mute 20
 comp-lzo no   #this option is deprecated since openvpn2.4. For 2.4 and above, use "compress" instead
 #compress
 
-#fragment 1200       ##### for UDPspeeder with --mode 0, no need to set this. But for --mode 1, it's important to set this.
-#mssfix 1200         ##### same as above
+#fragment 1200       ##### for UDPspeeder with --mode 0, no need to set this. But for --mode 1, it's important to set this. it's a conservative value, you can turn it up a bit
+#mssfix 1200         ##### same as above.   
 
 sndbuf 2000000      ##### important
 rcvbuf 2000000      ##### important
@@ -81,8 +81,8 @@ mute 20
 comp-lzo no   #this option is deprecated since openvpn2.4. For 2.4 and above, use "compress" instead
 #compress
 
-fragment 1200       ##### very important    you can turn it up a bit. but, the lower the safer
-mssfix 1200         ##### very important
+#fragment 1200       ##### for UDPspeeder with --mode 0, no need to set this. But for --mode 1, it's important to set this. it's a conservative value, you can turn it up a bit
+#mssfix 1200         ##### same as above.   
 
 sndbuf 2000000      ##### important
 rcvbuf 2000000      ##### important
