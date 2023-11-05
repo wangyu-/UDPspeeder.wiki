@@ -1,4 +1,6 @@
-Although UDPspeeder is usually described as a tunnel with FEC, it is also a tunnel with user-space packet splitter that can allow huge packets to pass through the network efficiently.
+Although UDPspeeder is usually described as a tunnel with FEC, it is also a tunnel that can allow huge packets to pass through the network efficiently.
+
+UDPspeeder has a user-space packet splitter build in, you can send huge packet through UDPspeeder, UDPspeeder will split it for you at sender end and re-assemble at receiver end. As a reasult, only small packets are seen on the wire.
 
 ## Compile time limitation
 By default UDPspeeder supports passthrough of packets as large as `3600`, which should be good enough for almost all applications in practice.
