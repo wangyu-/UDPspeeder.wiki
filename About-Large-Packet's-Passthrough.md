@@ -3,7 +3,7 @@ By default UDPspeeder supports passthrough of packets as large as 3600, which sh
 
 This is at the moment limited by a compile time parameter.
 
-If you indeed need to bypass the limitation, you can change the `max_data_len` in `https://github.com/wangyu-/UDPspeeder/blob/branch_libev/common.h`,  from `3600` to any value <=65535.
+If you indeed need to bypass the limitation, you can change the `max_data_len` in `https://github.com/wangyu-/UDPspeeder/blob/branch_libev/common.h`,  from `3600` to any value `<=65535`.
 
 ## FEC Mode
 UDPspeeder has two FEC modes: `--mode 0` (default)  and `--mode 1`.
