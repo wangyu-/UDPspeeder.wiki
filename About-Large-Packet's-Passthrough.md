@@ -34,7 +34,7 @@ For another few examples:
 `-f1:3,2:4,8:6,20:10` ([Fine-grained-FEC-Parameters](https://github.com/wangyu-/UDPspeeder/wiki/Fine-grained-FEC-Parameters)) a packet can be splitted into at most 20 piceces if needed. (the largest num in `-f` matters here)
 
 For another example:
-`-f1:2` means, a packet at be spliited into at most 1 picece. In other words, which means the splitter cannot split the packet. So even if I said UDPspeeder supports passthrough of packets as large as 3600,  if you set the parameter `1` it cannot make  full use of the 3600.  That's the reason why I don't suggest use `-f1:y` in [[Suggested-parameters]]
+`-f1:2` means, a packet at be splitted into at most 1 picece. In other words, which means the splitter cannot split the packet. So even if I said UDPspeeder supports passthrough of packets as large as 3600,  if you set the parameter `1` it cannot make  full use of the 3600.  That's the reason why I don't suggest use `-f1:y` in [[Suggested-parameters]]
 
 
 #### Guideline for `-fx:y` in terms of large packet's pass through
