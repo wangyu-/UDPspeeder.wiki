@@ -34,3 +34,9 @@ For another few examples:
 For another example:
 `-f1:2` means, a packet at be spliited into at most 1 picece. In other words, which means the splitter cannot split the packet. So even if I said UDPspeeder supports passthrough of packets as large as 3600,  if you set the parameter `1` it cannot make  full use of the 3600.  That's the reason why I don't suggest use `-f1:y` in [[Suggested-parameters]]
 
+
+#### Guideline for `-fx:y` in terms of large packet's pass through
+
+Assume your  MTU is 1250,  if you need packet `>1250` to pass through, you need x to be `>1`. If you need packet `1250*2` to pass through, you need x to be `>2`.    
+
+In general, if you need packet `>L` to pass through you need `x > L/MTU`
