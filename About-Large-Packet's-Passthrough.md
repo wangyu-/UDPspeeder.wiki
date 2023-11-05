@@ -19,8 +19,7 @@ I don't suggest you to use `--mode 1` to send large packet, unless you understan
 
 assume you use `--mode 0`, there are two important parameters that affects large packet's pass through:
 
-`--mtu` tells the use space packet splitter, the max size of post-splitted packet size.  You need to make sure this is smaller than your network's max allowed size. If you don't know the correct value, then use `1250` it cannot go wrong.
-
+`--mtu` tells the use space packet splitter, the max size of post-splitted packet size.  You need to make sure this is smaller than your network's max allowed size. If you don't know the correct value then use `1250`, it cannot go wrong.
 
 `-f` parameters is the parameter for FEC encoder, however it also affects the user space packet splitter.  For example for `-f 2:4` or `-f 2:3`, the `2` decides the max number of pieces a packet can be splitted into;  `2` means a large packet can be splitted into at most 2 pieces.
 
