@@ -7,7 +7,7 @@ This is at the moment limited by a compile time parameter. If you indeed need to
 UDPspeeder has two FEC modes: `--mode 0` (default)  and `--mode 1`.
 If you want large packet to go through efficiently, use `--mode 0`.
 
-`--mode 0` have user space packet splitter by design, `--mode 0` will try to split the packet at sender end and reassemble at receiver end.
+`--mode 0` have user space packet splitter by design, `--mode 0` will try to split the packet at sender end and reassemble at receiver end, which allows you to make full use of the `3600` mentioned above.
 
 #### how about `--mode 1`
 `--mode 1` doesn't have user space packet splitter. `for --mode 1`, if you want to let large packet go through you have to rely on the kernel space IP packet splitter, which can enlarge your underlying network's packet loss. You might also need to disable the kernel PMTU to get kernel space IP packet splitter work correctly.  
