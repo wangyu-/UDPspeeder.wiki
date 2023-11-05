@@ -5,6 +5,8 @@ This is at the moment limited by a compile time parameter.
 
 If you indeed need to bypass the limitation, you can change the `max_data_len` in `https://github.com/wangyu-/UDPspeeder/blob/branch_libev/common.h`,  from `3600` to any value `<=65535`.
 
+(for 99% of real world use, I don't think you ever need to change this)
+
 ## FEC Mode
 UDPspeeder has two FEC modes: `--mode 0` (default)  and `--mode 1`.
 If you want large packet to go through efficiently, use `--mode 0`.
