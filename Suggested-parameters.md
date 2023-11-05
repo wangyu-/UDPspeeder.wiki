@@ -40,7 +40,7 @@ Sure, you can change `-f10:6` to something like `-f10:10`.
 
 ## Meaning of parameters
 
-`-fx:y` send y redundant packets for every x packets.  (Its not suggest to use x=1, with x=1 you have to pay attention to mtu problem)
+`-fx:y` send y redundant packets for every x packets.  (Its not suggest to use x=1, with x=1 you have to pay attention to mtu problem. The detailed reason is explained in [[About-Large-Packet's-Passthrough]])
 
 `--timeout t` means the max latency allowed(for one direction)
 
