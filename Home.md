@@ -21,6 +21,8 @@ Welcome to the UDPspeeder wiki!
 
 [[Fine-grained FEC Parameters]]
 
+[[On AVX2 and Multiple-Core support]]
+
 ## 中文
 
 [[中文文章]]
