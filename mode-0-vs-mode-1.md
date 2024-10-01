@@ -6,7 +6,8 @@ In UDPspeeder. we have 2 fec modes:
 ## mode 0
 because of packet merger-and-splitter:
 1. FEC will be more traffic-efficient, since we don't need to consider packet of unequal size
-2. user usually don't need to consider MTU problems. If UDPspeeder see packet too large, it will automatically cut it into smaller size
+2. user usually don't need to consider MTU problems. If UDPspeeder see packet too large, it will automatically cut it into smaller size. 
+    * whether too large or not is determined by the `--mtu` option
 3. it follows a "if FEC fails, original packets also lost scheme". 
     * For example assume there is 20 original packets + redundant 10 packets,  if >=11 packets are lost, all the 30 are lost.
     * Because of this reason,  UDPspeeder might make your packet-loss worse.
@@ -16,5 +17,6 @@ because of packet merger-and-splitter:
 because of no packet merger-and-splitter:
 1. typically more bandwitdh because fec need to encode packet of unequal size
 2. upper-level program need to guaranteed the packet sending to UDPspeeder doesn't exceed certain MTU
+    * the `--mtu` option only works in warning purpose. It doesn't have real effect.
 3. it follows a "if FEC fails, original packets not lost scheme".
     * parameter like `-f 20:1` is fine with `--mode 0`
