@@ -12,7 +12,7 @@ because of packet merger-and-splitter:
     * Because of this reason,  UDPspeeder might make your packet-loss worse.
     * This is the reason why `-f 20:1` is not a good idea with `--mode 0`
 
-## mode 0
+## mode 1
 because of no packet merger-and-splitter:
 1. typically more bandwitdh because fec need to encode packet of unequal size
 2. upper-level program need to guaranteed the packet sending to UDPspeeder doesn't exceed certain MTU
