@@ -21,3 +21,8 @@ because of no packet merger-and-splitter:
     * the `--mtu` option only works in warning purpose. It doesn't have real effect.
 3. it follows a "if FEC fails, original packets not lost scheme".
     * parameter like `-f 20:1` is fine with `--mode 0`
+
+## see also
+for calculating after-fec packet loss for mode 0 and mode 1, see:
+
+https://github.com/wangyu-/UDPspeeder/wiki/After-FEC-Packet-loss
