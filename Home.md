@@ -23,6 +23,8 @@ Welcome to the UDPspeeder wiki!
 
 [[On AVX2/Neon and Multiple-Core support]]
 
+[[After-FEC Packet-loss]]
+
 ## 中文
 
 [[中文文章]]
