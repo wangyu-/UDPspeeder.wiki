@@ -26,5 +26,5 @@ after-fec packet loss of mode 1 is stricting better than both:
 1. orignal packet loss
 2. mode 0's after-fec packet loss
 
-(assumming packet loss p is fixed and uniform)
+(assuming packet loss p is fixed and uniform)
 
